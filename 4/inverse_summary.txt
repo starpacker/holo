@@ -1,0 +1,4 @@
+Best test loss: 317 (*1e-3)
+Best model: C:/holo/4/inverse_best_e160_l317.mdl
+Forward model used: C:/holo/4/44033fe50l201.mdl
+Epochs: 200
