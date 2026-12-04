@@ -1,0 +1,14 @@
+Epoch    0: Train RMSE= 360.6, Test RMSE= 349.5, LR=1.00e-06, Grad=0.2763
+Epoch    2: Train RMSE= 297.6, Test RMSE= 280.9, LR=1.10e-05, Grad=0.1281
+Epoch    4: Train RMSE= 270.2, Test RMSE= 261.6, LR=2.10e-05, Grad=0.0785
+Epoch    6: Train RMSE= 262.4, Test RMSE= 254.9, LR=3.09e-05, Grad=0.0850
+Epoch    8: Train RMSE= 256.7, Test RMSE= 247.4, LR=4.09e-05, Grad=0.1013
+Epoch   10: Train RMSE= 251.9, Test RMSE= 242.4, LR=5.09e-05, Grad=0.1108
+Epoch   12: Train RMSE= 248.3, Test RMSE= 239.0, LR=6.09e-05, Grad=0.1138
+Epoch   14: Train RMSE= 245.2, Test RMSE= 236.4, LR=7.09e-05, Grad=0.1142
+Epoch   16: Train RMSE= 242.6, Test RMSE= 233.2, LR=8.08e-05, Grad=0.1134
+Epoch   18: Train RMSE= 240.0, Test RMSE= 231.3, LR=9.08e-05, Grad=0.1113
+Epoch   20: Train RMSE= 237.9, Test RMSE= 229.5, LR=1.01e-04, Grad=0.1100
+Epoch   22: Train RMSE= 235.9, Test RMSE= 227.7, LR=1.11e-04, Grad=0.1078
+Epoch   24: Train RMSE= 234.2, Test RMSE= 226.2, LR=1.21e-04, Grad=0.1063
+Epoch   26: Train RMSE= 232.0, Test RMSE= 224.6, LR=1.31e-04, Grad=0.1040
