@@ -1,0 +1,25 @@
+rows 96, failed 0
+EM hours stage 1+2: 6.155
+feasible B0 n=12 mean FDTD RMSE 0.4428  per-wl [0.4025, 0.4685, 0.4372]
+feasible B1 n=12 mean FDTD RMSE 0.4141  per-wl [0.3672, 0.4268, 0.4144]
+feasible B2 n=12 mean FDTD RMSE 0.4310  per-wl [0.3587, 0.4622, 0.4337]
+feasible B3 n=12 mean FDTD RMSE 0.4368  per-wl [0.3833, 0.4647, 0.4319]
+feasible B3-B0: mean diff -0.0060 CI [-0.0245, 0.0150] wins 7 losses 5 n=12
+feasible B2-B0: mean diff -0.0118 CI [-0.0285, 0.0075] wins 9 losses 3 n=12
+feasible B3-B1: mean diff 0.0227 CI [0.0013, 0.0458] wins 5 losses 7 n=12
+feasible B1-B0: mean diff -0.0287 CI [-0.0442, -0.0133] wins 11 losses 1 n=12
+feasible B3-B2: mean diff 0.0057 CI [-0.0097, 0.0213] wins 5 losses 7 n=12
+design B0 n=12 mean FDTD RMSE 0.5074  per-wl [0.4905, 0.5236, 0.5009]
+design B1 n=12 mean FDTD RMSE 0.5009  per-wl [0.4746, 0.522, 0.4984]
+design B2 n=12 mean FDTD RMSE 0.4962  per-wl [0.4809, 0.4944, 0.5053]
+design B3 n=12 mean FDTD RMSE 0.5058  per-wl [0.4952, 0.5209, 0.4961]
+design B3-B0: mean diff -0.0016 CI [-0.0197, 0.0150] wins 5 losses 7 n=12
+design B2-B0: mean diff -0.0111 CI [-0.0273, 0.0047] wins 9 losses 3 n=12
+design B3-B1: mean diff 0.0049 CI [-0.0079, 0.0157] wins 5 losses 7 n=12
+design B1-B0: mean diff -0.0065 CI [-0.0201, 0.0067] wins 5 losses 7 n=12
+design B3-B2: mean diff 0.0096 CI [-0.0038, 0.0202] wins 2 losses 10 n=12
+mean transmitted amplitude per method: {'B0': 0.0013, 'B1': 0.0013, 'B2': 0.0014, 'B3': 0.0014}
+
+--- evaluation done ---
+wrote 468 rows to C:\holo\results\manifest.csv
+DONE

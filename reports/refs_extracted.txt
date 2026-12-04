@@ -1,0 +1,11 @@
+References
+[1] Chen, W. T. &amp; Capasso, F. Flat optics: controlling wavefronts with optical metasurfaces. Nature Reviews Materials 6, 381–399 (2021).
+[2] Maguid, E. et al. Multiplexed metasurfaces for wavefront control. ACS Photonics 4, 2462–2471 (2017).
+[3] Liu, D. et al. A tandem neural network for inverse design of metasurfaces. Nanophotonics 8, 1271–1279 (2019).
+[11] Transfer Learning with Gradient-based Optimization Enhances Multifunctional Holography. (2025).
+[5] Jiang, J. &amp; Fan, J. A. Global optimization of dielectric metasurfaces using a physics-driven neural network. Nano Letters 19, 5366–5372 (2019).
+[6] Zhu, J.-Y. et al. Unpaired image-to-image translation using cycle-consistent adversarial networks. In Proc. IEEE ICCV, 2223–2232 (2017).
+[7] Lakshminarayanan, B. et al. Simple and scalable predictive uncertainty estimation using deep ensembles. In NeurIPS 30 (2017).
+[8] Kendall, A. &amp; Gal, Y. What uncertainties do we need in Bayesian deep learning for computer vision? In NeurIPS 30 (2017).
+[9] Hinton, G. et al. Distilling the knowledge in a neural network. arXiv:1503.02531 (2015).
+[10] Lu, L. et al. DeepONet: Learning nonlinear operators for identifying differential equations. J. Comp. Phys. 430, 110081 (2021).

@@ -1,0 +1,25 @@
+2026-12-04 02:11:11 waiting for stage-2 evaluation
+2026-12-04 05:11:12 stage 2 done, starting y-pol runs
+2026-12-04 09:00:57 run B3 pol90 rc=0 B3 rc 0 ok True n_rect 294 pols (90,) wall_s 13784
+2026-12-04 09:00:58 analyse B3 rc=0
+670_xx_(+1,0): R_total 0.203 desired 0.0336 strongest (1, 0) 0.0336 zero-order 0.0005 gate True
+800_xx_(0,+1): R_total 0.203 desired 0.0171 strongest (0, -1) 0.0224 zero-order 0.0030 gate False
+670_yy_(-1,0): R_total 0.151 desired 0.0534 strongest (-1, 0) 0.0534 zero-order 0.0145 gate True
+800_yy_(0,-1): R_total 0.151 desired 0.0368 strongest (0, -1) 0.0368 zero-order 0.0024 gate True
+
+2026-12-04 12:57:08 run B0 pol90 rc=0 B0 rc 0 ok True n_rect 308 pols (90,) wall_s 14169
+2026-12-04 12:57:10 analyse B0 rc=0
+670_xx_(+1,0): R_total 0.100 desired 0.0121 strongest (0, 0) 0.0179 zero-order 0.0179 gate False
+800_xx_(0,+1): R_total 0.100 desired 0.0128 strongest (0, 1) 0.0128 zero-order 0.0127 gate True
+670_yy_(-1,0): R_total 0.072 desired 0.0211 strongest (-1, 0) 0.0211 zero-order 0.0095 gate True
+800_yy_(0,-1): R_total 0.072 desired 0.0071 strongest (-1, 0) 0.0118 zero-order 0.0005 gate False
+
+2026-12-04 16:52:17 run B1 pol90 rc=0 B1 rc 0 ok True n_rect 303 pols (90,) wall_s 14107
+2026-12-04 16:52:19 analyse B1 rc=0
+670_xx_(+1,0): R_total 0.172 desired 0.0276 strongest (1, 0) 0.0276 zero-order 0.0082 gate True
+800_xx_(0,+1): R_total 0.172 desired 0.0322 strongest (0, 1) 0.0322 zero-order 0.0136 gate True
+670_yy_(-1,0): R_total 0.135 desired 0.0414 strongest (-1, 0) 0.0414 zero-order 0.0189 gate True
+800_yy_(0,-1): R_total 0.135 desired 0.0261 strongest (0, -1) 0.0261 zero-order 0.0006 gate True
+
+2026-12-04 16:52:21 manifest rc=0 wrote 468 rows to C:\holo\results\manifest.csv
+2026-12-04 16:52:21 DONE

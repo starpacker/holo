@@ -1,0 +1,7 @@
+shipped shape (103, 16) rerun shape (103, 16)
+shipped vs rerun (same geometry request), cols 1-8: RMS diff 0, RMS shipped 0.08285, rel 0
+shipped vs grid8 row0: RMS diff 0.08584 (rel 1.036)
+shipped encoded vs label row0: RMSE 0.4209
+rerun_wrongmap encoded vs label row0: RMSE 0.4209
+grid8 encoded vs label row0: RMSE 0.3788
+shipped cols 9-16 RMS 0.1091

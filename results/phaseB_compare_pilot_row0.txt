@@ -1,0 +1,11 @@
+old: pixels=['1', '3', '4', '5', '9', '15', '16', '18', '19', '21', '24', '27'] n_rows=103 n_cols_first_row=16
+new: pixels=['1', '3', '4', '5', '9', '15', '16', '18', '19', '21', '24', '27'] n_rows=103 n_cols_first_row=16
+first row old (first 6 tokens): ['-0.0711271+0.0846943i', '-0.0121372+0.143119i', '-0.00656182-0.000963287i', '-0.00663155-0.000951421i', '0.00221955+0.00127097i', '0.00303863+0.00198041i']
+first row new (first 6 tokens): ['-0.0711271+0.0846943i', '-0.0121372+0.143119i', '-0.00656182-0.000963287i', '-0.00663155-0.000951421i', '0.00221955+0.00127097i', '0.00303863+0.00198041i']
+parsed complex arrays: old (103, 16), new (103, 16)
+max |old|=0.2347  max |old-new|=7.064e-05  mean |old-new|=5.392e-06
+relative max difference = 0.0003009
+col 0: rms diff = 0, rms old = 0.155
+col 1: rms diff = 0, rms old = 0.1628
+col 2: rms diff = 0, rms old = 0.0468
+col 3: rms diff = 0, rms old = 0.0468

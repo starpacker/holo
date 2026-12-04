@@ -1,0 +1,343 @@
+============================================================
+Pushing Holo Project to GitHub
+============================================================
+
+1. Checking repository...
+   OK: https://github.com/starpacker/holo
+
+2. Collecting files...
+   144 files to upload
+
+3. Uploading files...
+  HTTP 409: {"message":"is at c2a874f626626bd5c7ba8a85179e060f7524941e but expected 153749aef811be47bf8ce468d089f8d50611779e","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file
+   [1/144] OK  4/VDNN_phase_array/loss.txt
+  HTTP 409: {"message":"is at 6ed7f62f5669d30cea8256f328b66792c1dacfea but expected 33b0f5294fe79d82b8908e016f10f29f7a29b791","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file
+   [2/144] OK  4/VDNN_phase_array/tensor_output_10.txt
+  HTTP 409: {"message":"is at 1e9cbc2f369f0327b08033286b3f88e046a9fbe6 but expected eb444123bf45de01bee772a35ac09de427e6897b","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file
+   [3/144] OK  4/VDNN_phase_array/tensor_output_11.txt
+  HTTP 409: {"message":"is at 0a7bb3af9814e21ce5fab8659f980246f91099c2 but expected 0f3e99a0f723289fc50150a4dae9c0fcd7e608b7","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file
+   [4/144] OK  4/VDNN_phase_array/tensor_output_2.txt
+  HTTP 409: {"message":"is at d07bbfea73df3e7e2219f03a811012b717867160 but expected 0a7bb3af9814e21ce5fab8659f980246f91099c2","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file
+   [5/144] OK  4/VDNN_phase_array/tensor_output_3.txt
+  HTTP 409: {"message":"is at ff733369bfb34b44c1150a45a5b2d754670aa9e1 but expected 2f0f2d0764e882edc7e77e5b49ac5e048e23e5d1","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file
+   [6/144] OK  4/VDNN_phase_array/tensor_output_4.txt
+  HTTP 409: {"message":"is at 1a586451105252493f6e6425e0ff820da0d3ffca but expected ff733369bfb34b44c1150a45a5b2d754670aa9e1","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file
+   [7/144] OK  4/VDNN_phase_array/tensor_output_5.txt
+  HTTP 409: {"message":"is at 245fd8352dc3f8821f9a2ad846addf7c65118df4 but expected ec6a14c4badefe37ad09fffd02649be26ebe59c7","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file
+   [8/144] OK  4/VDNN_phase_array/tensor_output_6.txt
+   [9/144] OK  4/VDNN_phase_array/tensor_output_7.txt
+  HTTP 409: {"message":"is at 44b3e94f7e291fcecd4a07938f5cd88ea4cbe4fd but expected 9152400f15e436ea3ffce6c030c9048af2df7125","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file
+   [10/144] OK  4/VDNN_phase_array/tensor_output_8.txt
+  HTTP 409: {"message":"is at fdf80a5f1a38b8ddba9fc31e9f9cfddd99eecc0e but expected a5ea5a7e9bda253756cf9c3090c6096818990628","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file
+   [11/144] OK  4/VDNN_phase_array/tensor_output_9.txt
+   [12/144] OK  4/VDNN_phase_array/tensor_output_origin.txt
+   [13/144] OK  4/best/VDNN_best.py
+  HTTP 409: {"message":"is at d707dfe5dc3c2221f86f464e1f1c6c3b0ccc15f5 but expected c79f0bbae3154e7a6af52df9bde1fdc20ac26aec","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file
+   [14/144] OK  4/best/tensor_output_7.txt
+   [15/144] OK  README.md
+  HTTP 409: {"message":"is at a162ba4befd962aafb4040b5f7eb5509b17b9b3d but expected 49b35507a684412cd5bf9b3c3274f4692f3c0e20","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file
+   [16/144] OK  REPORT.md
+   [17/144] OK  VDNN_phase_array.py
+   [18/144] OK  backup_v1/run_forward.py
+  HTTP 409: {"message":"is at 021c165db72484cc4aba87ae43487ab26f2da304 but expected 3acb8cc113507eabbef94122ad849ac7a88df552","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file
+   [19/144] OK  backup_v1/run_inverse.py
+   [20/144] OK  backup_v1/train_back.py
+   [21/144] OK  backup_v1/train_for.py
+  HTTP 409: {"message":"is at 93a27bf6f6c700c35501e1d07d9b52349e181127 but expected ec2f9839f0045e75bfab7e682dedb1a252f689a0","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file
+   [22/144] OK  dataset/opr_530.txt
+  HTTP 409: {"message":"is at dbce0c8bb37c53b2702415c459f4748162db349a but expected 46b47c038968bd9f2b8e984045f68ebbb0136860","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file
+   [23/144] OK  dataset/opr_670.txt
+  HTTP 409: {"message":"is at f95256dee8a935387f6e787ecc947fb9de6f59d2 but expected 9456f6fcfc5ba5edb335ef9f9c2decba5a787328","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file
+   [24/144] OK  dataset/opr_800.txt
+  HTTP 409: {"message":"is at 2337dfb7b9509c2e0f6f2d59a47723ee963ab096 but expected 21b9874137215ac40733579e528f40a358de430f","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file
+   [25/144] OK  dataset/st.txt
+  HTTP 409: {"message":"is at b1eadaf80f7453228985b3c134e4c00ffe832f96 but expected 08f6bb436a9b000c9eda1cf0c48233ca6df1a7ba","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file
+   [26/144] OK  dataset/st_36.txt
+   [27/144] SKIP fdtd/Double-sided.fsp (too large)
+  HTTP 409: {"message":"is at 9cb62aab7ca5482974df628866d74a9986187904 but expected b1eadaf80f7453228985b3c134e4c00ffe832f96","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file
+   [28/144] OK  fdtd/Double-sided_run.lsf
+  HTTP 409: {"message":"is at 20222d1fd88c9e5a680bc4c68c3963b10d4f06f8 but expected eef12af68168aed90fb0b79f3bcde28541389896","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file
+   [29/144] OK  fdtd/Double-sided_template.lsf
+   [30/144] OK  fdtd/single_data.txt
+   [31/144] OK  generate_report_plots.py
+   [32/144] OK  push_output.txt
+  HTTP 409: {"message":"is at f3a28cbc35508b71d67bb6881c9938d3acdc0615 but expected 3418cefb513db7da6bc2b4de761f444402f7d0aa","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file
+   [33/144] OK  run_forward.py
+   [34/144] OK  run_forward_v2.py
+   [35/144] OK  run_inverse.py
+   [36/144] OK  run_inverse_v2.py
+   [37/144] OK  run_inverse_v2_orig_fwd.py
+  HTTP 409: {"message":"is at 9bf3d99bc92b8d6f039e0e6271ac26e715eedaf7 but expected 43cc3302d4ac499e5045c35b6afc77d0e9e08b83","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file
+   [38/144] OK  run_inverse_v3.py
+   [39/144] OK  test_fdtd_vs_dataset.py
+   [40/144] OK  train_back.py
+   [41/144] OK  train_for.py
+   [42/144] OK  train_forward_mappo.py
+  HTTP 409: {"message":"is at 7e77a6bc8aee1a82feaf7f162f8be3348239c49f but expected 633c6ec4d7406583e8e75833f53d51ccaa9b4140","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file
+   [43/144] OK  train_inverse_mappo.py
+   [44/144] OK  whole.py
+   [45/144] OK  .gitignore
+  HTTP 409: {"message":"is at 89ac40d14ad01c285aed153b7d8387a627b988a1 but expected fb5ba7efede3692f28606bcd031677baa83d6a52","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file
+   [46/144] OK  4/VDNN_phase_array/best_now.png
+  HTTP 409: {"message":"is at b090513725c4c028541a2cc9723b29900b408552 but expected 67ac23fcee65c0252bba2627c89079988a074942","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file
+   [47/144] OK  4/VDNN_phase_array/origin.png
+  HTTP 409: {"message":"is at 73ba67836b8d4b2b3b437e4ca8edb9f9f0399487 but expected 9dafad247e3857831c66b731feb0e6e3d9a98f7a","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file
+   [48/144] OK  4/VDNN_phase_array/origin_color.jpg
+   [49/144] OK  4/VDNN_phase_array/zero_start.png
+  HTTP 409: {"message":"is at 3f7fbcb4ad9945126bdee1e4276098dcc9695389 but expected a02a63a52374ec1296e10aa40b3e562326c8e1a2","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file
+   [50/144] OK  4/best/0.png
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/Capital letters/0.jpg' (found at least ' ')
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/Capital letters/0.jpg' (found at least ' ')
+   [51/144] OK  pictures/Capital letters/0.jpg
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/Capital letters/1.jpg' (found at least ' ')
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/Capital letters/1.jpg' (found at least ' ')
+   [52/144] OK  pictures/Capital letters/1.jpg
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/Capital letters/10.jpg' (found at least ' ')
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/Capital letters/10.jpg' (found at least ' ')
+   [53/144] OK  pictures/Capital letters/10.jpg
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/Capital letters/11.jpg' (found at least ' ')
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/Capital letters/11.jpg' (found at least ' ')
+   [54/144] OK  pictures/Capital letters/11.jpg
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/Capital letters/12.jpg' (found at least ' ')
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/Capital letters/12.jpg' (found at least ' ')
+   [55/144] OK  pictures/Capital letters/12.jpg
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/Capital letters/13.jpg' (found at least ' ')
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/Capital letters/13.jpg' (found at least ' ')
+   [56/144] OK  pictures/Capital letters/13.jpg
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/Capital letters/14.jpg' (found at least ' ')
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/Capital letters/14.jpg' (found at least ' ')
+   [57/144] OK  pictures/Capital letters/14.jpg
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/Capital letters/15.jpg' (found at least ' ')
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/Capital letters/15.jpg' (found at least ' ')
+   [58/144] OK  pictures/Capital letters/15.jpg
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/Capital letters/16.jpg' (found at least ' ')
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/Capital letters/16.jpg' (found at least ' ')
+   [59/144] OK  pictures/Capital letters/16.jpg
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/Capital letters/17.jpg' (found at least ' ')
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/Capital letters/17.jpg' (found at least ' ')
+   [60/144] OK  pictures/Capital letters/17.jpg
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/Capital letters/18.jpg' (found at least ' ')
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/Capital letters/18.jpg' (found at least ' ')
+   [61/144] OK  pictures/Capital letters/18.jpg
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/Capital letters/19.jpg' (found at least ' ')
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/Capital letters/19.jpg' (found at least ' ')
+   [62/144] OK  pictures/Capital letters/19.jpg
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/Capital letters/2.jpg' (found at least ' ')
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/Capital letters/2.jpg' (found at least ' ')
+   [63/144] OK  pictures/Capital letters/2.jpg
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/Capital letters/20.jpg' (found at least ' ')
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/Capital letters/20.jpg' (found at least ' ')
+   [64/144] OK  pictures/Capital letters/20.jpg
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/Capital letters/21.jpg' (found at least ' ')
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/Capital letters/21.jpg' (found at least ' ')
+   [65/144] OK  pictures/Capital letters/21.jpg
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/Capital letters/22.jpg' (found at least ' ')
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/Capital letters/22.jpg' (found at least ' ')
+   [66/144] OK  pictures/Capital letters/22.jpg
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/Capital letters/23.jpg' (found at least ' ')
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/Capital letters/23.jpg' (found at least ' ')
+   [67/144] OK  pictures/Capital letters/23.jpg
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/Capital letters/24.jpg' (found at least ' ')
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/Capital letters/24.jpg' (found at least ' ')
+   [68/144] OK  pictures/Capital letters/24.jpg
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/Capital letters/25.jpg' (found at least ' ')
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/Capital letters/25.jpg' (found at least ' ')
+   [69/144] OK  pictures/Capital letters/25.jpg
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/Capital letters/3.jpg' (found at least ' ')
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/Capital letters/3.jpg' (found at least ' ')
+   [70/144] OK  pictures/Capital letters/3.jpg
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/Capital letters/4.jpg' (found at least ' ')
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/Capital letters/4.jpg' (found at least ' ')
+   [71/144] OK  pictures/Capital letters/4.jpg
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/Capital letters/5.jpg' (found at least ' ')
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/Capital letters/5.jpg' (found at least ' ')
+   [72/144] OK  pictures/Capital letters/5.jpg
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/Capital letters/6.jpg' (found at least ' ')
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/Capital letters/6.jpg' (found at least ' ')
+   [73/144] OK  pictures/Capital letters/6.jpg
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/Capital letters/7.jpg' (found at least ' ')
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/Capital letters/7.jpg' (found at least ' ')
+   [74/144] OK  pictures/Capital letters/7.jpg
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/Capital letters/8.jpg' (found at least ' ')
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/Capital letters/8.jpg' (found at least ' ')
+   [75/144] OK  pictures/Capital letters/8.jpg
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/Capital letters/9.jpg' (found at least ' ')
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/Capital letters/9.jpg' (found at least ' ')
+   [76/144] OK  pictures/Capital letters/9.jpg
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/Lowercase letters/0.jpg' (found at least ' ')
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/Lowercase letters/0.jpg' (found at least ' ')
+   [77/144] OK  pictures/Lowercase letters/0.jpg
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/Lowercase letters/1.jpg' (found at least ' ')
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/Lowercase letters/1.jpg' (found at least ' ')
+   [78/144] OK  pictures/Lowercase letters/1.jpg
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/Lowercase letters/10.jpg' (found at least ' ')
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/Lowercase letters/10.jpg' (found at least ' ')
+   [79/144] OK  pictures/Lowercase letters/10.jpg
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/Lowercase letters/11.jpg' (found at least ' ')
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/Lowercase letters/11.jpg' (found at least ' ')
+   [80/144] OK  pictures/Lowercase letters/11.jpg
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/Lowercase letters/12.jpg' (found at least ' ')
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/Lowercase letters/12.jpg' (found at least ' ')
+   [81/144] OK  pictures/Lowercase letters/12.jpg
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/Lowercase letters/13.jpg' (found at least ' ')
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/Lowercase letters/13.jpg' (found at least ' ')
+   [82/144] OK  pictures/Lowercase letters/13.jpg
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/Lowercase letters/14.jpg' (found at least ' ')
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/Lowercase letters/14.jpg' (found at least ' ')
+   [83/144] OK  pictures/Lowercase letters/14.jpg
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/Lowercase letters/15.jpg' (found at least ' ')
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/Lowercase letters/15.jpg' (found at least ' ')
+   [84/144] OK  pictures/Lowercase letters/15.jpg
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/Lowercase letters/16.jpg' (found at least ' ')
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/Lowercase letters/16.jpg' (found at least ' ')
+   [85/144] OK  pictures/Lowercase letters/16.jpg
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/Lowercase letters/17.jpg' (found at least ' ')
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/Lowercase letters/17.jpg' (found at least ' ')
+   [86/144] OK  pictures/Lowercase letters/17.jpg
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/Lowercase letters/18.jpg' (found at least ' ')
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/Lowercase letters/18.jpg' (found at least ' ')
+   [87/144] OK  pictures/Lowercase letters/18.jpg
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/Lowercase letters/19.jpg' (found at least ' ')
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/Lowercase letters/19.jpg' (found at least ' ')
+   [88/144] OK  pictures/Lowercase letters/19.jpg
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/Lowercase letters/2.jpg' (found at least ' ')
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/Lowercase letters/2.jpg' (found at least ' ')
+   [89/144] OK  pictures/Lowercase letters/2.jpg
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/Lowercase letters/20.jpg' (found at least ' ')
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/Lowercase letters/20.jpg' (found at least ' ')
+   [90/144] OK  pictures/Lowercase letters/20.jpg
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/Lowercase letters/21.jpg' (found at least ' ')
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/Lowercase letters/21.jpg' (found at least ' ')
+   [91/144] OK  pictures/Lowercase letters/21.jpg
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/Lowercase letters/22.jpg' (found at least ' ')
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/Lowercase letters/22.jpg' (found at least ' ')
+   [92/144] OK  pictures/Lowercase letters/22.jpg
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/Lowercase letters/23.jpg' (found at least ' ')
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/Lowercase letters/23.jpg' (found at least ' ')
+   [93/144] OK  pictures/Lowercase letters/23.jpg
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/Lowercase letters/24.jpg' (found at least ' ')
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/Lowercase letters/24.jpg' (found at least ' ')
+   [94/144] OK  pictures/Lowercase letters/24.jpg
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/Lowercase letters/25.jpg' (found at least ' ')
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/Lowercase letters/25.jpg' (found at least ' ')
+   [95/144] OK  pictures/Lowercase letters/25.jpg
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/Lowercase letters/3.jpg' (found at least ' ')
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/Lowercase letters/3.jpg' (found at least ' ')
+   [96/144] OK  pictures/Lowercase letters/3.jpg
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/Lowercase letters/4.jpg' (found at least ' ')
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/Lowercase letters/4.jpg' (found at least ' ')
+   [97/144] OK  pictures/Lowercase letters/4.jpg
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/Lowercase letters/5.jpg' (found at least ' ')
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/Lowercase letters/5.jpg' (found at least ' ')
+   [98/144] OK  pictures/Lowercase letters/5.jpg
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/Lowercase letters/6.jpg' (found at least ' ')
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/Lowercase letters/6.jpg' (found at least ' ')
+   [99/144] OK  pictures/Lowercase letters/6.jpg
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/Lowercase letters/7.jpg' (found at least ' ')
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/Lowercase letters/7.jpg' (found at least ' ')
+   [100/144] OK  pictures/Lowercase letters/7.jpg
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/Lowercase letters/8.jpg' (found at least ' ')
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/Lowercase letters/8.jpg' (found at least ' ')
+   [101/144] OK  pictures/Lowercase letters/8.jpg
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/Lowercase letters/9.jpg' (found at least ' ')
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/Lowercase letters/9.jpg' (found at least ' ')
+   [102/144] OK  pictures/Lowercase letters/9.jpg
+   [103/144] OK  pictures/number/0.jpg
+  HTTP 409: {"message":"is at 5f9fc15e96ca52e17c4ae0e5999629d6849a6558 but expected 363e107b8579c01a1d16e40a287c6026451a00ff","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file
+   [104/144] OK  pictures/number/1.jpg
+   [105/144] OK  pictures/number/2.jpg
+   [106/144] OK  pictures/number/3.jpg
+   [107/144] OK  pictures/number/4.jpg
+  HTTP 409: {"message":"is at 95bbaf9de1c4d738c49978a6c0d2b84ad93aa6b7 but expected 2df9e79a37bbb920d99ce32e59f7cde1ae2a1c83","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file
+   [108/144] OK  pictures/number/5.jpg
+   [109/144] OK  pictures/number/6.jpg
+   [110/144] OK  pictures/number/7.jpg
+   [111/144] OK  pictures/number/8.jpg
+   [112/144] OK  pictures/number/9.jpg
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/zodiac signs/0.jpg' (found at least ' ')
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/zodiac signs/0.jpg' (found at least ' ')
+   [113/144] OK  pictures/zodiac signs/0.jpg
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/zodiac signs/1.jpg' (found at least ' ')
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/zodiac signs/1.jpg' (found at least ' ')
+   [114/144] OK  pictures/zodiac signs/1.jpg
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/zodiac signs/10.jpg' (found at least ' ')
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/zodiac signs/10.jpg' (found at least ' ')
+   [115/144] OK  pictures/zodiac signs/10.jpg
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/zodiac signs/11.jpg' (found at least ' ')
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/zodiac signs/11.jpg' (found at least ' ')
+   [116/144] OK  pictures/zodiac signs/11.jpg
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/zodiac signs/2.jpg' (found at least ' ')
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/zodiac signs/2.jpg' (found at least ' ')
+   [117/144] OK  pictures/zodiac signs/2.jpg
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/zodiac signs/3.jpg' (found at least ' ')
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/zodiac signs/3.jpg' (found at least ' ')
+   [118/144] OK  pictures/zodiac signs/3.jpg
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/zodiac signs/4.jpg' (found at least ' ')
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/zodiac signs/4.jpg' (found at least ' ')
+   [119/144] OK  pictures/zodiac signs/4.jpg
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/zodiac signs/5.jpg' (found at least ' ')
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/zodiac signs/5.jpg' (found at least ' ')
+   [120/144] OK  pictures/zodiac signs/5.jpg
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/zodiac signs/6.jpg' (found at least ' ')
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/zodiac signs/6.jpg' (found at least ' ')
+   [121/144] OK  pictures/zodiac signs/6.jpg
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/zodiac signs/7.jpg' (found at least ' ')
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/zodiac signs/7.jpg' (found at least ' ')
+   [122/144] OK  pictures/zodiac signs/7.jpg
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/zodiac signs/8.jpg' (found at least ' ')
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/zodiac signs/8.jpg' (found at least ' ')
+   [123/144] OK  pictures/zodiac signs/8.jpg
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/zodiac signs/9.jpg' (found at least ' ')
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/zodiac signs/9.jpg' (found at least ' ')
+   [124/144] OK  pictures/zodiac signs/9.jpg
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/zodiac signs/new/0.jpg' (found at least ' ')
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/zodiac signs/new/0.jpg' (found at least ' ')
+   [125/144] OK  pictures/zodiac signs/new/0.jpg
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/zodiac signs/new/1.jpg' (found at least ' ')
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/zodiac signs/new/1.jpg' (found at least ' ')
+   [126/144] OK  pictures/zodiac signs/new/1.jpg
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/zodiac signs/new/10.jpg' (found at least ' ')
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/zodiac signs/new/10.jpg' (found at least ' ')
+   [127/144] OK  pictures/zodiac signs/new/10.jpg
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/zodiac signs/new/11.jpg' (found at least ' ')
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/zodiac signs/new/11.jpg' (found at least ' ')
+   [128/144] OK  pictures/zodiac signs/new/11.jpg
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/zodiac signs/new/2.jpg' (found at least ' ')
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/zodiac signs/new/2.jpg' (found at least ' ')
+   [129/144] OK  pictures/zodiac signs/new/2.jpg
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/zodiac signs/new/3.jpg' (found at least ' ')
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/zodiac signs/new/3.jpg' (found at least ' ')
+   [130/144] OK  pictures/zodiac signs/new/3.jpg
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/zodiac signs/new/4.jpg' (found at least ' ')
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/zodiac signs/new/4.jpg' (found at least ' ')
+   [131/144] OK  pictures/zodiac signs/new/4.jpg
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/zodiac signs/new/5.jpg' (found at least ' ')
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/zodiac signs/new/5.jpg' (found at least ' ')
+   [132/144] OK  pictures/zodiac signs/new/5.jpg
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/zodiac signs/new/6.jpg' (found at least ' ')
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/zodiac signs/new/6.jpg' (found at least ' ')
+   [133/144] OK  pictures/zodiac signs/new/6.jpg
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/zodiac signs/new/7.jpg' (found at least ' ')
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/zodiac signs/new/7.jpg' (found at least ' ')
+   [134/144] OK  pictures/zodiac signs/new/7.jpg
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/zodiac signs/new/8.jpg' (found at least ' ')
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/zodiac signs/new/8.jpg' (found at least ' ')
+   [135/144] OK  pictures/zodiac signs/new/8.jpg
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/zodiac signs/new/9.jpg' (found at least ' ')
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/zodiac signs/new/9.jpg' (found at least ' ')
+   [136/144] OK  pictures/zodiac signs/new/9.jpg
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/zodiac signs/zodiac signs.jpeg' (found at least ' ')
+  Error: URL can't contain control characters. '/repos/starpacker/holo/contents/pictures/zodiac signs/zodiac signs.jpeg' (found at least ' ')
+   [137/144] OK  pictures/zodiac signs/zodiac signs.jpeg
+   [138/144] OK  plots/01_forward_comparison.png
+   [139/144] OK  plots/02_inverse_comparison.png
+   [140/144] OK  plots/03_all_inverse_models.png
+   [141/144] OK  plots/04_summary_bar.png
+   [142/144] OK  plots/05_forward_error_floor.png
+   [143/144] OK  plots/06_bottleneck_diagram.png
+   [144/144] OK  plots/07_scaling_analysis.png
+
+============================================================
+Done: 143 OK, 0 Failed
+https://github.com/starpacker/holo
+============================================================

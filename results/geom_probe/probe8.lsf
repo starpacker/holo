@@ -1,0 +1,38 @@
+f="c:/holo/results/geom_probe/probe8_out.txt";
+write(f,"start");
+try{
+selectall;
+n=getnumber;
+write(f,"n="+num2str(n));
+for(i=1:n){
+  nm=get("name",i);
+  if(nm!="rectangle0" & !(findstring(nm,"rectangle")==1)){
+    s=nm;
+    try{ s=s+" | type="+get("type",i); }catch(e1);
+    try{ s=s+" | x span="+num2str(get("x span",i)); }catch(e2);
+    try{ s=s+" | y span="+num2str(get("y span",i)); }catch(e3);
+    try{ s=s+" | z="+num2str(get("z",i)); }catch(e4);
+    try{ s=s+" | z span="+num2str(get("z span",i)); }catch(e5);
+    try{ s=s+" | material="+get("material",i); }catch(e6);
+    try{ s=s+" | index="+num2str(get("index",i)); }catch(e7);
+    write(f,s);
+  }
+}
+}catch(errMsg);
+try{
+s="rect0 material="+getnamed("structures::rectangle0","material");
+write(f,s);
+}catch(e8);
+try{
+s="rect0 index="+num2str(getnamed("structures::rectangle0","index"));
+write(f,s);
+}catch(e9);
+try{
+s="FDTD bc x="+getnamed("FDTD","x min bc")+" y="+getnamed("FDTD","y min bc")+" zmin="+getnamed("FDTD","z min bc")+" zmax="+getnamed("FDTD","z max bc");
+write(f,s);
+}catch(e10);
+try{
+s="src axis="+getnamed("source","injection axis")+" dir="+getnamed("source","direction");
+write(f,s);
+}catch(e11);
+write(f,"end");

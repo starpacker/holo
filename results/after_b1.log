@@ -1,0 +1,8 @@
+2026-12-03 18:35:30 waiting
+2026-12-03 20:03:32 analyse B1 rc=0
+670_xx_(+1,0): R_total 0.172 desired 0.0276 strongest (1, 0) 0.0276 zero-order 0.0082 gate True
+800_xx_(0,+1): R_total 0.172 desired 0.0322 strongest (0, 1) 0.0322 zero-order 0.0136 gate True
+pol90.mat missing (solver run did not finish this polarisation): channels with incident angle 90 not evaluated
+
+2026-12-03 20:03:33 manifest rc=0 wrote 311 rows to C:\holo\results\manifest.csv
+2026-12-03 20:03:33 DONE

@@ -1,0 +1,1 @@
+Phase B: FDTD validation of designed geometries. Artifacts: results/fdtd_ledger.csv, results/fdtd_cache/, results/phaseB_eval_b2_designs.txt/.json (written after the stage-1 batch), results/phaseB_*.txt (pilot).

@@ -1,0 +1,80 @@
+Ansys Lumerical 2024 R1 FDTD Solver Version 8.31.3633 (Windows 64bit)
+ expires (month/day/year): 12/31/2035
+using config file: Ansys Licensing set with ANSYSLMD_LICENSE_FILE
+license host: 1055@localhost
+current time: 周三 12月 2 23:20:30 2026
+Running on host: computer
+host available memory (GB): 18.793263
+All processes are communicating and ready to proceed to simulation...
+Running fsp file: C:\Program Files\Lumerical\v241\bin\fdtd-engine-msmpi.exe -t 20 -remote -shared-solve-license QU5TWVNfTElDRU5TSU5HX0NPTlRFWFRfREFUQT08QU5TWVNfTElDRU5TSU5HX0NPTlRFWFRfREFUQT48SUQ+ZjYwNzYyNmUtYWE3ZC00NTViLWJkNzgtZDE4YTlmMjdlYjczPC9JRD48VFlQRT5IUENfUEFSQU1FVFJJQzwvVFlQRT48TkFNRT5IUEMgUGFyYW1ldHJpYzwvTkFNRT48SEFORExFUj41MDMyOUBjb21wdXRlcjwvSEFORExFUj48L0FOU1lTX0xJQ0VOU0lOR19DT05URVhUX0RBVEE+Cg== C:/holo/results/fdtd_cache/3d1bda621e45419c/Double-sided.fsp
+number of processors is 1
+processors are distributed as: 1x1x1
+Running 3D Simulation
+Starting meshing
+Simulation size in gridpoints: 98 x 98 x 116
+Refined 0 mesh cells (0%)
+Completed meshing!
+Meshing complete in 0.484375 seconds of CPU time
+48496 48496
+Starting meshing
+Simulation size in gridpoints: 98 x 98 x 116
+Refined 0 mesh cells (0%)
+Completed meshing!
+Meshing complete in 0.5625 seconds of CPU time
+41120 41120
+Starting meshing
+Simulation size in gridpoints: 98 x 98 x 116
+Refined 0 mesh cells (0%)
+Completed meshing!
+Meshing complete in 0.5625 seconds of CPU time
+95936 95936
+finished material properties
+Meshing Time: 1.7476 seconds, Init Electrical Material Time: 0.118756 seconds, Init Magnetic Material Time: 0.0039488
+Using selected optimization level: 2
+Selecting 3d kernel for splitFieldDirection=0 and optLevel=2
+-----------------------------------------
+Beginning initialization of 3D Simulation
+Starting to add sources to simulation
+Adding 3D Gaussian source propagating in Z
+Starting to add boundary conditions to simulation
+Adding 3D Periodic BC
+Adding 3D Periodic BC
+Adding 3D Periodic BC
+Adding 3D Periodic BC
+Adding 3D PML BC
+Adding 3D PML BC
+Starting to add monitors to Simulation
+Adding analysis monitor
+Adding 3D DFT monitor
+Adding 3D DFT monitor
+Finished initialization of 3D Simulation
+-----------------------------------------
+All processes are communicating and ready to proceed to simulation...
+Starting 104900 total iterations
+0.0457578% complete. Elapsed simulation time: 4.57578e-16 secs. Max time remaining: 14 mins, 0 secs. Auto Shutoff: 1
+1.20496% complete. Elapsed simulation time: 1.20496e-14 secs. Max time remaining: 13 mins, 48 secs. Auto Shutoff: 1
+2.30314% complete. Elapsed simulation time: 2.30314e-14 secs. Max time remaining: 13 mins, 35 secs. Auto Shutoff: 0.253213
+3.40133% complete. Elapsed simulation time: 3.40133e-14 secs. Max time remaining: 13 mins, 25 secs. Auto Shutoff: 0.0427705
+4.49952% complete. Elapsed simulation time: 4.49952e-14 secs. Max time remaining: 13 mins, 16 secs. Auto Shutoff: 0.00939182
+5.5977% complete. Elapsed simulation time: 5.5977e-14 secs. Max time remaining: 13 mins, 6 secs. Auto Shutoff: 0.0026187
+6.69589% complete. Elapsed simulation time: 6.69589e-14 secs. Max time remaining: 12 mins, 56 secs. Auto Shutoff: 0.0010206
+7.79408% complete. Elapsed simulation time: 7.79408e-14 secs. Max time remaining: 12 mins, 47 secs. Auto Shutoff: 0.000477149
+8.89227% complete. Elapsed simulation time: 8.89227e-14 secs. Max time remaining: 12 mins, 38 secs. Auto Shutoff: 0.000193392
+9.99045% complete. Elapsed simulation time: 9.99045e-14 secs. Max time remaining: 12 mins, 28 secs. Auto Shutoff: 4.8693e-05
+11.0886% complete. Elapsed simulation time: 1.10886e-13 secs. Max time remaining: 12 mins, 19 secs. Auto Shutoff: 2.08597e-05
+100% complete. Max time remaining: 0 mins, 0 secs. Auto Shutoff: 9.059e-06
+Early termination of simulation, the autoshutoff criteria are satisfied.
+Completed 12498 iterations, or 1.191419e-13s of Simulation Time
+Process 0 starting to collect data
+    collecting monitor data
+    collecting source data
+Finished collecting data
+Simulation completed successfully at: 周三 12月 2 23:22:11 2026
+Overall wall time measurements in seconds: 101.93
+    time to mesh and initialize: 1.93787
+    time to run FDTD simulation: 99.0442
+    time to checkpoint simulation: 0
+    time to finalize data and save to files: 0.392816
+    miscellaneous time: 0.555527
+    FDTD solver speed on process 0: 140.579 Mnodes/s
+    total FDTD solver speed on 1 processes: 140.579 Mnodes/s

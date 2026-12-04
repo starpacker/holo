@@ -1,0 +1,54 @@
+{
+  "seed": 20261202,
+  "split_seed": 20261202,
+  "epochs": 150,
+  "best_epoch": 50,
+  "val": {
+    "rmse": 0.207658588886261,
+    "rmse_530": 0.15725192427635193,
+    "rmse_670": 0.21183624863624573,
+    "rmse_800": 0.24446575343608856
+  },
+  "test": {
+    "rmse": 0.20488442480564117,
+    "rmse_530": 0.15475238859653473,
+    "rmse_670": 0.20997503399848938,
+    "rmse_800": 0.2406139075756073
+  },
+  "train": {
+    "rmse": 0.18490897119045258,
+    "rmse_530": 0.1432148963212967,
+    "rmse_670": 0.19224035739898682,
+    "rmse_800": 0.2123843878507614
+  },
+  "gpu_hours": 0.03502477122677697,
+  "n_train": 35269,
+  "n_val": 4391,
+  "n_test": 4373,
+  "rotation_leakage_test_to_train": 0,
+  "test_mean_predictor": {
+    "rmse": 0.31609997153282166,
+    "rmse_530": 0.28184887766838074,
+    "rmse_670": 0.31603485345840454,
+    "rmse_800": 0.3470457196235657
+  },
+  "old_checkpoints_on_new_test": {
+    "44033fe50l201.mdl": {
+      "rmse": 0.18390454351902008,
+      "rmse_530": 0.14141567051410675,
+      "rmse_670": 0.1919044852256775,
+      "rmse_800": 0.21127447485923767,
+      "note": "old split unknown; test rows may have been in its training set"
+    },
+    "forward_best_e50_l205.mdl": {
+      "rmse": 0.18459586799144745,
+      "rmse_530": 0.141574889421463,
+      "rmse_670": 0.19153061509132385,
+      "rmse_800": 0.2133060246706009,
+      "note": "old split unknown; test rows may have been in its training set"
+    },
+    "forward_v2_best_e35_l193.mdl": {
+      "error": "AttributeError(\"Can't get attribute 'StO_v2' on <module '__main__' from 'c:\\\\\\\\holo\\\\\\\\experiments\\\\\\\\phaseA_forward_baseline.py'>\")"
+    }
+  }
+}

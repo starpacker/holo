@@ -1,0 +1,13 @@
+pilot rows: [0, 8632, 16536, 18999, 23589, 24211, 33832, 35660]
+FDTD array shape per row: (103, 16)
+hypotheses tested: 288
+pooled MAE=0.3385 off=0 grp=1 T=[[0,1],[2,3]] conj=False AtA sc neg=False | per-row {0: 0.283, 8632: 0.344, 16536: 0.302, 18999: 0.29, 23589: 0.429, 24211: 0.346, 33832: 0.305, 35660: 0.41}
+pooled MAE=0.3385 off=0 grp=1 T=[[0,1],[2,3]] conj=True AtA sc neg=True | per-row {0: 0.283, 8632: 0.344, 16536: 0.302, 18999: 0.29, 23589: 0.429, 24211: 0.346, 33832: 0.305, 35660: 0.41}
+pooled MAE=0.3525 off=1 grp=1 T=[[0,1],[2,3]] conj=False AtA sc neg=False | per-row {0: 0.301, 8632: 0.348, 16536: 0.366, 18999: 0.319, 23589: 0.429, 24211: 0.341, 33832: 0.319, 35660: 0.397}
+pooled MAE=0.3525 off=1 grp=1 T=[[0,1],[2,3]] conj=True AtA sc neg=True | per-row {0: 0.301, 8632: 0.348, 16536: 0.366, 18999: 0.319, 23589: 0.429, 24211: 0.341, 33832: 0.319, 35660: 0.397}
+pooled MAE=0.3564 off=-1 grp=1 T=[[0,1],[2,3]] conj=False AtA sc neg=False | per-row {0: 0.328, 8632: 0.324, 16536: 0.305, 18999: 0.291, 23589: 0.394, 24211: 0.398, 33832: 0.361, 35660: 0.449}
+pooled MAE=0.3564 off=-1 grp=1 T=[[0,1],[2,3]] conj=True AtA sc neg=True | per-row {0: 0.328, 8632: 0.324, 16536: 0.305, 18999: 0.291, 23589: 0.394, 24211: 0.398, 33832: 0.361, 35660: 0.449}
+pooled MAE=0.3585 off=0 grp=1 T=[[0,2],[3,1]] conj=False AtA sc neg=False | per-row {0: 0.307, 8632: 0.36, 16536: 0.36, 18999: 0.354, 23589: 0.393, 24211: 0.374, 33832: 0.327, 35660: 0.392}
+pooled MAE=0.3585 off=0 grp=1 T=[[0,2],[3,1]] conj=True AtA sc neg=True | per-row {0: 0.307, 8632: 0.36, 16536: 0.36, 18999: 0.354, 23589: 0.393, 24211: 0.374, 33832: 0.327, 35660: 0.392}
+median pooled MAE over hypotheses: 0.4086
+null (random dataset row vs pilot row) MAE: mean 0.3634, 5th pct 0.1837

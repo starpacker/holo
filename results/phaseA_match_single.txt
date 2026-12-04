@@ -1,0 +1,10 @@
+pixel_index = [1, 3, 4, 5, 9, 15, 16, 18, 19, 21, 24, 27]
+base1 n=36: checked 8 symmetries
+base1 n=64: checked 8 symmetries
+GEOMETRY MATCH base=0 n=36 rot0: row 0
+base0 n=36: checked 8 symmetries
+base0 n=64: checked 8 symmetries
+response match (sc): best rows [1533, 40672, 3564] MAE [0.264, 0.2739, 0.2751]; median MAE over dataset 0.4437
+  best row geometry: 110101011010011000011111111111101111
+response match (cs): best rows [9455, 36776, 8146] MAE [0.1673, 0.1791, 0.18]; median MAE over dataset 0.3557
+  best row geometry: 100110111100111110110111110011101111

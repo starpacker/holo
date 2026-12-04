@@ -1,0 +1,87 @@
+rows=44033 train=35269 val=4391 test=4373 Y range=[0.000,1.000]
+rotation-class leakage test->train: 0
+epoch 0 val_rmse 0.25356 elapsed_s 3
+epoch 5 val_rmse 0.22520 elapsed_s 7
+epoch 10 val_rmse 0.21618 elapsed_s 11
+epoch 15 val_rmse 0.21194 elapsed_s 15
+epoch 20 val_rmse 0.21053 elapsed_s 19
+epoch 25 val_rmse 0.21005 elapsed_s 24
+epoch 30 val_rmse 0.20859 elapsed_s 28
+epoch 35 val_rmse 0.20948 elapsed_s 32
+epoch 40 val_rmse 0.20888 elapsed_s 36
+epoch 45 val_rmse 0.20887 elapsed_s 41
+epoch 50 val_rmse 0.20766 elapsed_s 45
+epoch 55 val_rmse 0.20878 elapsed_s 49
+epoch 60 val_rmse 0.20983 elapsed_s 53
+epoch 65 val_rmse 0.20942 elapsed_s 57
+epoch 70 val_rmse 0.20932 elapsed_s 61
+epoch 75 val_rmse 0.20848 elapsed_s 65
+epoch 80 val_rmse 0.20928 elapsed_s 69
+epoch 85 val_rmse 0.20998 elapsed_s 74
+epoch 90 val_rmse 0.20998 elapsed_s 78
+epoch 95 val_rmse 0.20971 elapsed_s 82
+epoch 100 val_rmse 0.21028 elapsed_s 86
+epoch 105 val_rmse 0.21106 elapsed_s 90
+epoch 110 val_rmse 0.21121 elapsed_s 94
+epoch 115 val_rmse 0.21082 elapsed_s 98
+epoch 120 val_rmse 0.21069 elapsed_s 102
+epoch 125 val_rmse 0.21193 elapsed_s 107
+epoch 130 val_rmse 0.21220 elapsed_s 111
+epoch 135 val_rmse 0.21168 elapsed_s 115
+epoch 140 val_rmse 0.21183 elapsed_s 119
+epoch 145 val_rmse 0.21110 elapsed_s 123
+epoch 149 val_rmse 0.21165 elapsed_s 126
+{
+  "seed": 20261202,
+  "split_seed": 20261202,
+  "epochs": 150,
+  "best_epoch": 50,
+  "val": {
+    "rmse": 0.207658588886261,
+    "rmse_530": 0.15725192427635193,
+    "rmse_670": 0.21183624863624573,
+    "rmse_800": 0.24446575343608856
+  },
+  "test": {
+    "rmse": 0.20488442480564117,
+    "rmse_530": 0.15475238859653473,
+    "rmse_670": 0.20997503399848938,
+    "rmse_800": 0.2406139075756073
+  },
+  "train": {
+    "rmse": 0.18490897119045258,
+    "rmse_530": 0.1432148963212967,
+    "rmse_670": 0.19224035739898682,
+    "rmse_800": 0.2123843878507614
+  },
+  "gpu_hours": 0.03502477122677697,
+  "n_train": 35269,
+  "n_val": 4391,
+  "n_test": 4373,
+  "rotation_leakage_test_to_train": 0,
+  "test_mean_predictor": {
+    "rmse": 0.31609997153282166,
+    "rmse_530": 0.28184887766838074,
+    "rmse_670": 0.31603485345840454,
+    "rmse_800": 0.3470457196235657
+  },
+  "old_checkpoints_on_new_test": {
+    "44033fe50l201.mdl": {
+      "rmse": 0.18390454351902008,
+      "rmse_530": 0.14141567051410675,
+      "rmse_670": 0.1919044852256775,
+      "rmse_800": 0.21127447485923767,
+      "note": "old split unknown; test rows may have been in its training set"
+    },
+    "forward_best_e50_l205.mdl": {
+      "rmse": 0.18459586799144745,
+      "rmse_530": 0.141574889421463,
+      "rmse_670": 0.19153061509132385,
+      "rmse_800": 0.2133060246706009,
+      "note": "old split unknown; test rows may have been in its training set"
+    },
+    "forward_v2_best_e35_l193.mdl": {
+      "error": "AttributeError(\"Can't get attribute 'StO_v2' on <module '__main__' from 'c:\\\\\\\\holo\\\\\\\\experiments\\\\\\\\phaseA_forward_baseline.py'>\")"
+    }
+  }
+}

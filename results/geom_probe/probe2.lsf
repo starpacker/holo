@@ -1,0 +1,26 @@
+load("probe.fsp");
+nl = endl;
+out = "";
+select("FDTD");
+out = out + "x " + num2str(get("x min")) + " " + num2str(get("x max")) + nl;
+out = out + "y " + num2str(get("y min")) + " " + num2str(get("y max")) + nl;
+out = out + "z " + num2str(get("z min")) + " " + num2str(get("z max")) + nl;
+out = out + "bc xmin " + get("x min bc") + nl;
+out = out + "bc ymin " + get("y min bc") + nl;
+out = out + "bc zmin " + get("z min bc") + nl;
+out = out + "bc zmax " + get("z max bc") + nl;
+out = out + "mesh acc " + num2str(get("mesh accuracy")) + nl;
+out = out + "sim time " + num2str(get("simulation time")) + nl;
+out = out + "freq pts " + num2str(get("global monitor frequency points")) + nl;
+names = {"source", "front_monitor", "back_monitor"};
+for (i = 1:3) {
+  select(names{i});
+  out = out + names{i} + " x " + num2str(get("x")) + " xspan " + num2str(get("x span")) + " y " + num2str(get("y")) + " yspan " + num2str(get("y span")) + " z " + num2str(get("z")) + nl;
+}
+select("front_monitor");
+out = out + "front type " + num2str(get("monitor type")) + nl;
+select("back_monitor");
+out = out + "back type " + num2str(get("monitor type")) + nl;
+select("source");
+out = out + "src axis " + get("injection axis") + " dir " + get("direction") + nl;
+write("probe2_out.txt", out);

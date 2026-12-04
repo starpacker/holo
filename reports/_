@@ -1,0 +1,77 @@
+$ErrorActionPreference = 'Stop'
+$dir = 'c:\holo\reports'
+
+$phaseB = @'
+## Independent FDTD evaluation of the inverse pipelines (stages 1 and 2)
+
+The frozen protocol evaluated 12 feasible targets (rows of the dataset) and 12 design targets (random phase fields, seed 20261204) for each pipeline, using the reduced template on the 8-point grid. Stage 1 covered B0 to B3 (results/phaseB_eval_b2_designs.txt, experiments/phaseB_evaluate.py); stage 2 added B1 repeats and the B4 and B5 pipelines (experiments/phaseE2_evaluate.py). Results are combined in results/post_final.log with the 612-row manifest in results/manifest.csv. The metric is the unweighted RMSE between the FDTD-derived 60-element encoding of the designed geometry and the target encoding.
+
+Methods: B0 conventional network; B1 conventional network plus an equal-budget random-flip search (the control); B2 SCID without UGR; B3 full SCID with UGR; B4 ensemble forward network plus SHA and no VWCC, binarised without search; B5 B4 followed by a steepest-descent search with an RMSE-only objective (180 evaluations).
+
+Mean FDTD RMSE on the 12 feasible targets: B0 0.4428, B1 0.4141, B2 0.4310, B3 0.4368, B4 0.4400, B5 0.4399. On the 12 design targets: B0 0.5074, B1 0.5009, B2 0.4962, B3 0.5058, B4 0.5069, B5 0.4866.
+
+Paired bootstrap comparisons (95% interval, n = 12 targets per group) give the following mean differences in RMSE; a negative value means the first method is better.
+
+Feasible targets: B1 minus B0 is -0.0287 (interval -0.0443 to -0.0134, 11 wins and 1 loss). B3 minus B0 is -0.0060 (interval -0.0245 to 0.0150). B3 minus B1 is 0.0227 (interval 0.0018 to 0.0458, 5 wins and 7 losses). B2 minus B0 is -0.0118 (interval -0.0289 to 0.0078). B4 minus B0 is -0.0028 (interval -0.0190 to 0.0146). B5 minus B0 is -0.0029 (interval -0.0169 to 0.0121). B5 minus B4 is -0.0001 (interval -0.0142 to 0.0145). B5 minus B1 is 0.0258 (interval 0.0093 to 0.0446).
+
+Design targets: B5 minus B0 is -0.0208 (interval -0.0368 to -0.0050, 9 wins and 3 losses). B5 minus B4 is -0.0203 (interval -0.0332 to -0.0085, 11 wins and 1 loss). B5 minus B3 is -0.0192 (interval -0.0325 to -0.0061, 9 wins and 3 losses). B5 minus B1 is -0.0143 (interval -0.0290 to 0.0003, 9 wins and 3 losses). B3 minus B0 is -0.0016 (interval -0.0202 to 0.0149). B3 minus B1 is 0.0049 (interval -0.0079 to 0.0156). B2 minus B0 is -0.0111 (interval -0.0272 to 0.0050). B4 minus B2 is 0.0107 (interval -0.0018 to 0.0206).
+
+Three conclusions follow. First, on design targets the simplified pipeline B5 significantly improves on the conventional network B0 (mean difference -0.0208, interval excludes zero, 9 wins against 3 losses), on the full method B3 (-0.0192) and on B4 (-0.0203, 11 wins against 1 loss). The B5-over-B4 gain isolates the discrete steepest-descent search, the component that carries the improvement on design targets. Second, the full method with uncertainty-guided refinement (B3) does not improve on B0 or B1 on either target type; its design-target intervals include zero, and on feasible targets it is significantly worse than B1. Third, on feasible targets the equal-budget random-flip control B1 is the best method and is significantly better than both B0 and B3.
+
+The stage-1 result in which B2 beat B0 on feasible targets (-0.0296 over six targets) did not replicate at n = 12: B2 minus B0 is now -0.0118 with an interval that includes zero. This is a caution that the six-target stage-1 comparisons were underpowered.
+
+All differences are small compared with the absolute error level of about 0.41 to 0.51, and two caveats limit how far the numbers can be read. First, the repository FDTD project does not reproduce the stored dataset labels (see the audit), so the error floor is dominated by the mismatch between the solver and the data the networks were trained on. Second, the mean transmitted amplitude reported by the evaluation script is about 0.0014 for every method, so the evaluated structures differ little in this quantity and the comparison is not informative about transmission efficiency.
+'@
+
+$narrative = @'
+## Independent FDTD evaluation of the inverse pipelines (stages 1 and 2)
+
+The frozen protocol evaluated 12 feasible targets (rows of the dataset) and 12 design targets (random phase fields, seed 20261204) for each pipeline, using the reduced template on the 8-point grid. The metric is the unweighted RMSE between the FDTD-derived 60-element encoding of the designed geometry and the target encoding. Sources: results/phaseB_eval_b2_designs.txt (stage 1, experiments/phaseB_evaluate.py) and the option E batch for B4 and B5 (experiments/phaseE2_evaluate.py), combined in results/post_final.log with the 612-row manifest in results/manifest.csv.
+
+Methods: B0 conventional network; B1 conventional network plus an equal-budget random-flip search (the control); B2 SCID without UGR; B3 full SCID with UGR; B4 ensemble forward network plus SHA and no VWCC, binarised without search; B5 B4 followed by a steepest-descent search with an RMSE-only objective (180 evaluations).
+
+Mean FDTD RMSE on the 12 feasible targets: B0 0.4428, B1 0.4141, B2 0.4310, B3 0.4368, B4 0.4400, B5 0.4399. On the 12 design targets: B0 0.5074, B1 0.5009, B2 0.4962, B3 0.5058, B4 0.5069, B5 0.4866.
+
+Paired bootstrap comparisons (95% interval, n = 12 targets per group) give the following mean differences in RMSE; a negative value means the first method is better.
+
+Feasible targets: B1 minus B0 is -0.0287 (interval -0.0443 to -0.0134, 11 wins and 1 loss). B3 minus B0 is -0.0060 (interval -0.0245 to 0.0150). B3 minus B1 is 0.0227 (interval 0.0018 to 0.0458, 5 wins and 7 losses). B2 minus B0 is -0.0118 (interval -0.0289 to 0.0078). B4 minus B0 is -0.0028 (interval -0.0190 to 0.0146). B5 minus B0 is -0.0029 (interval -0.0169 to 0.0121). B5 minus B4 is -0.0001 (interval -0.0142 to 0.0145). B5 minus B1 is 0.0258 (interval 0.0093 to 0.0446).
+
+Design targets: B5 minus B0 is -0.0208 (interval -0.0368 to -0.0050, 9 wins and 3 losses). B5 minus B4 is -0.0203 (interval -0.0332 to -0.0085, 11 wins and 1 loss). B5 minus B3 is -0.0192 (interval -0.0325 to -0.0061, 9 wins and 3 losses). B5 minus B1 is -0.0143 (interval -0.0290 to 0.0003, 9 wins and 3 losses). B3 minus B0 is -0.0016 (interval -0.0202 to 0.0149). B3 minus B1 is 0.0049 (interval -0.0079 to 0.0156). B2 minus B0 is -0.0111 (interval -0.0272 to 0.0050). B4 minus B2 is 0.0107 (interval -0.0018 to 0.0206).
+
+Three conclusions follow. First, on design targets the simplified pipeline B5 significantly improves on the conventional network B0 (mean difference -0.0208, interval excludes zero, 9 wins against 3 losses), on the full method B3 (-0.0192) and on B4 (-0.0203, 11 wins against 1 loss). The gain of B5 over B4 isolates the discrete steepest-descent search, which is the component that carries the improvement on design targets. Second, the full method with uncertainty-guided refinement (B3) does not improve on B0 or B1 on either target type; its design-target intervals include zero, and on feasible targets it is significantly worse than B1. Third, on feasible targets the equal-budget random-flip control B1 is the best method and is significantly better than both B0 and B3.
+
+The uncertainty-guided term (VWCC) does not contribute: B4, which drops VWCC, is not worse than B2 or B3, and the ablation below reaches the same conclusion. The UGR objective likewise does not help, since B5 uses an RMSE-only search objective and outperforms B3.
+
+All differences are small compared with the absolute error level of about 0.41 to 0.51, and two caveats limit how far the numbers can be read. First, the repository FDTD project does not reproduce the stored dataset labels (see the audit), so the error floor is dominated by the mismatch between the solver and the data the networks were trained on. Second, the mean transmitted amplitude reported by the evaluation script is about 0.0014 for every method, so the evaluated structures differ little in this quantity and the comparison is not informative about transmission efficiency.
+## Surrogate-side ablation (Phase C)
+
+The ablation used 12 feasible and 12 design targets and 3 seeds. The metric is the RMSE between the target encoding and the prediction of an independent forward network, so it measures surrogate-side cycle error only and is not an electromagnetic result. Source: results/phaseC_ablation.txt, produced by experiments/phaseC_ablation.py.
+
+Feasible and design RMSE by variant: plain network (A) 0.2640 and 0.4374; ensemble (E) 0.2124 and 0.4113; VWCC (V) 0.2268 and 0.4144; SHA (S) 0.2076 and 0.4079; VWCC with SHA (VS) 0.2296 and 0.4447.
+
+Starting from VS, discrete search gave these feasible and design RMSE values: random single-bit flips with the UGR objective 0.1856 and 0.4402; steepest descent on RMSE only 0.1828 and 0.4378; steepest descent with UGR at lambda 1 0.1848 and 0.4471. The start point was 0.2296 and 0.4762.
+
+The ensemble lowers the cycle error relative to the plain network. VWCC does not improve on the ensemble, and SHA gives at most a small gain. Discrete local search lowers the error from the start point, but UGR does not beat random flips or RMSE-only steepest descent. The ablation therefore does not support claims that VWCC or UGR contribute to the gain. This agrees with the FDTD result above, where the RMSE-only search objective in B5 outperforms the UGR-based B3.
+## Multiplexed supercell demonstration (Phase E, complete)
+
+Each device is a 4x4 periodic supercell (period 1.92 um) built from 16 unit-cell patterns and simulated in the repository FDTD project. The four channels are 670 nm xx to order (+1,0), 670 nm yy to (-1,0), 800 nm xx to (0,+1) and 800 nm yy to (0,-1). A channel passes the gate when the efficiency into the desired order is at least 1% and that order is the strongest co-polarised order. Source: results/phaseE/*/efficiency.txt, produced by experiments/phaseE_supercell.py (analyse). Full details and the per-channel table are in reports/results_phaseE.md.
+
+All y-polarised runs completed, so all four channels are reported for each device. Device B2 was not run because a further run would have exceeded the 24 EM-hour budget (see reports/budget.md). The phase sign convention of the solver was not verified, and only 8 of the 60 output elements are constrained by the device targets.
+
+Channels passed (efficiency at or above 1% and the strongest co-polarised order): B0 two of four, B3 three of four, B1 four of four. Peak single-channel efficiency is B3 at 5.34% on the 670 nm yy channel, against 4.14% for B1 and 2.11% for B0. B3 marginally fails the 800 nm xx channel, where a spurious (-1,0) order (2.24%) beats the desired (0,+1) order (1.71%). B0's only 800 nm xx pass is marginal (1.28% against 1.27% for the zero order).
+
+The device demonstration supports two statements. First, both the full method B3 and the control B1 steer light into the desired order on three or four of the four channels and clearly outperform the conventional network B0 (two channels). Second, the equal-budget random-flip control B1 is not inferior to B3 on channel count, so with one device per method the supercell demonstration does not by itself show a benefit of uncertainty-guided refinement. The statistically supported comparison remains the reduced-template RMSE study above.
+'@
+
+$utf8 = New-Object System.Text.UTF8Encoding($false)
+[System.IO.File]::WriteAllText((Join-Path $dir 'results_phaseB.md'), $phaseB, $utf8)
+[System.IO.File]::WriteAllText((Join-Path $dir 'results_narrative.md'), $narrative, $utf8)
+
+$pb = Join-Path $dir 'results_phaseB.md'
+$nr = Join-Path $dir 'results_narrative.md'
+$out = @()
+$out += 'phaseB bytes=' + (Get-Item $pb).Length + ' firstLine=' + (Get-Content $pb -TotalCount 1)
+$out += 'phaseB hasStage2=' + [bool](Select-String -Path $pb -Pattern 'stages 1 and 2' -Quiet) + ' hasB5=' + [bool](Select-String -Path $pb -Pattern 'B5 minus B0 is -0.0208' -Quiet) + ' hasStale=' + [bool](Select-String -Path $pb -Pattern '0.4512|six feasible targets' -Quiet)
+$out += 'narrative bytes=' + (Get-Item $nr).Length + ' firstLine=' + (Get-Content $nr -TotalCount 1)
+$out += 'narrative hasB5=' + [bool](Select-String -Path $nr -Pattern 'B5 minus B0 is -0.0208' -Quiet) + ' hasStale=' + [bool](Select-String -Path $nr -Pattern '0.4512|six feasible targets' -Quiet) + ' hasPhaseE=' + [bool](Select-String -Path $nr -Pattern 'Multiplexed supercell' -Quiet)
+[System.IO.File]::WriteAllText((Join-Path $dir '_fix_verify.txt'), ($out -join "`n"), $utf8)

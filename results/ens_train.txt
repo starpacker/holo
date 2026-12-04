@@ -1,0 +1,6 @@
+member 0 best_epoch 54 val 0.2065 test 0.2043 elapsed_s 51
+member 1 best_epoch 49 val 0.2058 test 0.2032 elapsed_s 103
+member 2 best_epoch 39 val 0.2061 test 0.2045 elapsed_s 156
+member 3 best_epoch 39 val 0.206 test 0.2035 elapsed_s 210
+member 4 best_epoch 39 val 0.2073 test 0.2048 elapsed_s 262
+{"rmse": 0.18816550076007843, "530": 0.13853447139263153, "670": 0.19571278989315033, "800": 0.22073392570018768} single mean 0.20407215356826783 gpu_h 0.07305237650871277

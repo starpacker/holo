@@ -1,0 +1,39 @@
+start
+FDTD|x = 0
+FDTD|x span = 4.8e-07
+FDTD|y = 0
+FDTD|y span = 4.8e-07
+FDTD|z min = -5e-07
+FDTD|z max = 7e-07
+FDTD|x min bc ERR Error: c:\holo\results\geom_probe\probe7.lsf line 12: argument list for write command is incorrect
+FDTD|x max bc ERR Error: c:\holo\results\geom_probe\probe7.lsf line 12: argument list for write command is incorrect
+FDTD|y min bc ERR Error: c:\holo\results\geom_probe\probe7.lsf line 12: argument list for write command is incorrect
+FDTD|y max bc ERR Error: c:\holo\results\geom_probe\probe7.lsf line 12: argument list for write command is incorrect
+FDTD|z min bc ERR Error: c:\holo\results\geom_probe\probe7.lsf line 12: argument list for write command is incorrect
+FDTD|z max bc ERR Error: c:\holo\results\geom_probe\probe7.lsf line 12: argument list for write command is incorrect
+FDTD|mesh accuracy = 4
+FDTD|simulation time = 1e-12
+source|x = 0
+source|x span = 9.6e-07
+source|y = 0
+source|y span = 9.6e-07
+source|z = -5e-07
+source|injection axis ERR Error: c:\holo\results\geom_probe\probe7.lsf line 12: argument list for write command is incorrect
+source|direction ERR Error: c:\holo\results\geom_probe\probe7.lsf line 12: argument list for write command is incorrect
+source|polarization angle = 90
+source|wavelength start = 5.3e-07
+source|wavelength stop = 1.55e-06
+front_monitor|x = 0
+front_monitor|x span = 4.8e-07
+front_monitor|y = 0
+front_monitor|y span = 4.8e-07
+front_monitor|z = 3e-07
+back_monitor|x = 0
+back_monitor|x span = 4.8e-07
+back_monitor|y = 0
+back_monitor|y span = 4.8e-07
+back_monitor|z = -5e-07
+front_monitor|monitor type ERR Error: c:\holo\results\geom_probe\probe7.lsf line 12: argument list for write command is incorrect
+front_monitor|override global monitor settings = 0
+front_monitor|frequency points = 103
+done

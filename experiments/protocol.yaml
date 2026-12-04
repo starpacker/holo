@@ -1,0 +1,73 @@
+# Frozen protocol for SCID unit-level validation (written 2026-12-02 20:40, before any B0-B3 comparison result exists).
+# Changes after this point must be logged in reports/audit.md with a reason and, if needed, a fresh holdout.
+data:
+  dataset_dir: dataset
+  geometry_file: dataset/st_36.txt        # 44,033 rows, 6x6 row-major bits
+  response_files: [dataset/opr_530.txt, dataset/opr_670.txt, dataset/opr_800.txt]
+  response_encoding: "30 phases (3 wavelengths x 10 polarization angles), each as (sin(phi)/2+0.5, cos(phi)/2+0.5); amplitude not stored"
+split:
+  seed: 20261202
+  rule: "group by rotation class min(s, s[::-1]); 80/10/10"
+  file: results/forward_v0_seed20261202/split.npz
+  sizes: {train: 35269, val: 4391, test: 4373}
+forward_baseline:
+  checkpoint: results/forward_v0_seed20261202/best_state.pt
+  test_rmse_unweighted: 0.2049
+pilot_rows_excluded_from_targets: [0, 8632, 16536, 18999, 23589, 24211, 33832, 35660]
+targets:
+  file: experiments/targets_frozen.npz     # also targets_frozen.json
+  feasible:
+    seed: 20261203
+    rule: "test split, not pilot, rotation class absent from train/val (4372 candidates)"
+    rows: [362, 459, 564, 1002, 7185, 15351, 19508, 21578, 22479, 34675, 40771, 41405]
+    lookup_library_excludes: "these rows and their rotation partners"
+  design:
+    seed: 20261204
+    rule: "12 random phase fields, 30 phases uniform in (-pi, pi), dataset sin/cos encoding"
+    note: "may be infeasible by construction; reported separately"
+methods:
+  B0: "conventional tandem inverse network, no VWCC/SHA, no search"
+  B1: "B0 output + random-priority bit-flip search, 180 candidate evaluations per target"
+  B2: "SCID (VWCC+SHA), no UGR"
+  B3: "SCID + UGR, 180 candidate evaluations per target"
+  candidate_budget_per_target: 180
+  search_seed_base: 20261210
+metrics:
+  primary: "unweighted RMSE between FDTD-derived phase encoding of the designed geometry and the target encoding, over the same 60 outputs for all methods"
+  secondary: [surrogate cycle RMSE, surrogate discrepancy on designed geometry, per-wavelength RMSE, circular phase error, runtime]
+  statistics: "paired bootstrap 95% CI (10,000 resamples, seed 20261220), wins/losses; feasible and design reported separately"
+solver:
+  fdtd: "Lumerical v241, fdtd/Double-sided.fsp, reduced template (forward incidence only), cache key = geometry + solver config"
+  em_budget_job_hours: 24
+  tolerance_convergence_rms: 0.03
+budget_cut_rule: "If EM budget cannot cover 24 targets plus device, cut to 6 feasible + 6 design (first 6 of each list, order as frozen) BEFORE viewing any comparative result."
+fallbacks:
+  device: "4 channels preferred; fall back to channels 1-2 (670 nm x->x (+1,0), y->y (-1,0)) if pilot cost is excessive"
+  rcwa: "omitted (no RCWA installed); RCWA-in-the-loop claims removed"
+
+# ---- Amendment 1 (2026-12-02 21:05, before any FDTD result for B0-B3 exists) ----
+geometry_mapping:
+  rule: "6x6 bit k (row r=k//6, col c=k%6) -> rectangle 8*(r+1)+(c+1) of the 8x8 grid in fdtd/Double-sided.fsp (offset (1,1), as in dataset/st.txt); fdtd_batch.py --grid8"
+  note: "earlier pilot runs (configs reduced_check, pilot_ref) used the 6x6 flat index, are discarded, but their EM hours are still charged"
+postprocessing:
+  rule_file: experiments/postproc_rule.json
+  selection: "single rule = best pooled hypothesis (288-hypothesis grid, fixed in advance) on the 8 grid8 pilot rows; applied identically to B0-B3"
+  caveat: "the stored dataset labels are NOT reproduced by the repository .fsp/template; FDTD-derived encoding is an independent physical metric, not a reproduction of dataset labels"
+method_definitions:
+  B0: "OtS network (train_back.py), cycle loss through ONE frozen forward net (ensemble member 0), hard threshold 0.5; seed 20261401, 4000 steps, batch 512"
+  B1: "B0 + random single-bit-flip search, 180 evaluations, accept if f0 cycle MSE decreases; seeds 20261210+target index"
+  B2: "same network/budget, ensemble-mean forward, VWCC (inverse ensemble-variance weights, stop-gradient, normalised), SHA (beta 1->20 over 80% of steps, straight-through hard last 20%)"
+  B3: "B2 + UGR: 5 rounds of steepest descent over 36 single flips (180 evaluations), objective = ensemble RMSE + 1.0 * mean ensemble std"
+  design_file: results/inverse/designs.json
+  fdtd_patterns: experiments/design_patterns.json   # 96 unique geometries; first 48 entries = the 6+6 minimum
+
+# ---- Amendment 2 (2026-12-02 21:30, before the B2 FDTD batch is launched) ----
+postprocessing_frozen:
+  rule: experiments/postproc_rule.json
+  pooled_mae_on_8_pilot_rows: 0.3385
+  null_mean_mae: 0.3634
+  discrepancy_rmse: {fdtd_vs_label: 0.4339, f0_vs_fdtd: 0.3897, ensemble_vs_fdtd: 0.3874, f0_vs_label: 0.1806}
+contingency:
+  stage1: "run the first 48 entries of design_patterns.json (6 feasible + 6 design targets x B0-B3) with existing weights, config b2_designs, reduced template, --grid8; evaluate once with phaseB_evaluate.py b2_designs 6"
+  stage2: "remaining 48 entries only if stage 1 completes and budget allows; cut rule applies"
+  stage3: "FDTD-labelled calibration/fine-tune only if budget remains after stage 1 and the device demo; reported as post-hoc"

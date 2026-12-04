@@ -1,0 +1,14 @@
+[DRAFT FOR AUTHOR REVIEW. NOT SUBMITTED. Sender, affiliations, date and editor name are to be supplied by the authors.]
+
+Dear Editor,
+
+We would like to submit the manuscript "Self-consistent inverse design of multifunctional metasurfaces with an imperfect learned forward model" for consideration as an Article in ACS Photonics.
+
+The manuscript studies a design problem that arises whenever a neural network replaces an electromagnetic solver inside an inverse-design loop: the learned forward model is imperfect, and the binary geometry returned by the inverse network is then judged by a different, independent solver. We combine a forward-model ensemble, a discrete local search, and an uncertainty penalty, and we test the combination against a conventional inverse network and a random-flip search control. The test uses frozen targets and an independent FDTD calculation, and we state which components help and which do not. A four-channel 4x4 periodic supercell is simulated with full-wave FDTD as a small multiplexed device demonstration.
+
+The study is computational. We report no fabrication or measurement. Full-device simulations of the 200x200 type were not performed. The limitations section lists the points where the evidence is weaker than the original draft claimed, including the finite agreement between the stored dataset labels and the repository FDTD project, and the small number of evaluated targets.
+
+The manuscript is not under consideration elsewhere. Author contributions, competing-interest, funding and data-availability statements are to be completed by the authors. Suggested reviewers are to be supplied by the authors.
+
+Sincerely,
+[Corresponding author name]

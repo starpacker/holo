@@ -1,0 +1,7 @@
+switchtolayout;
+out = "";
+for(i=0:63){
+  n = "structures::rectangle"+num2str(i);
+  out = out + num2str(i) + " " + num2str(getnamed(n,"x")*1e9) + " " + num2str(getnamed(n,"y")*1e9) + " " + num2str(getnamed(n,"x span")*1e9) + " " + num2str(getnamed(n,"y span")*1e9) + " " + num2str(getnamed(n,"z min")*1e9) + " " + num2str(getnamed(n,"z max")*1e9) + "\n";
+}
+write("probe_out.txt", out);

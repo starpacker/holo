@@ -1,0 +1,113 @@
+============================================================
+Inverse Model v2 (OtS_v2) Training - Improved
+============================================================
+Device: cuda:0
+Loading forward model: C:/holo/4\forward_v2_best_e35_l193.mdl
+Forward model params: 903964
+Inverse model params: 2213521
+Samples/epoch: 20000, Batches: 79, Epochs: 500
+LR: 0.0005, Batch: 256, Patience: 80
+Optimizer: AdamW (weight_decay=1e-4)
+Scheduler: CosineAnnealingWarmRestarts (T0=50, Tmult=2)
+Loss: 0.7*MSE + 0.3*Huber + 0.01*BinaryReg
+============================================================
+E   0 | TrainL: 378 | TestL: 367 (*1e-3) | LR: 0.000500
+  >> Best model saved: C:/holo/4/inverse_v2_best_e0_l367.mdl
+E   5 | TrainL: 351 | TestL: 349 (*1e-3) | LR: 0.000483
+  >> Best model saved: C:/holo/4/inverse_v2_best_e5_l349.mdl
+E  10 | TrainL: 344 | TestL: 343 (*1e-3) | LR: 0.000444
+  >> Best model saved: C:/holo/4/inverse_v2_best_e10_l343.mdl
+E  15 | TrainL: 341 | TestL: 340 (*1e-3) | LR: 0.000386
+  >> Best model saved: C:/holo/4/inverse_v2_best_e15_l340.mdl
+E  20 | TrainL: 339 | TestL: 338 (*1e-3) | LR: 0.000316
+  >> Best model saved: C:/holo/4/inverse_v2_best_e20_l338.mdl
+E  25 | TrainL: 338 | TestL: 337 (*1e-3) | LR: 0.000240
+  >> Best model saved: C:/holo/4/inverse_v2_best_e25_l337.mdl
+E  30 | TrainL: 337 | TestL: 336 (*1e-3) | LR: 0.000165
+  >> Best model saved: C:/holo/4/inverse_v2_best_e30_l336.mdl
+E  35 | TrainL: 336 | TestL: 336 (*1e-3) | LR: 0.000099
+E  40 | TrainL: 336 | TestL: 335 (*1e-3) | LR: 0.000048
+  >> Best model saved: C:/holo/4/inverse_v2_best_e40_l335.mdl
+E  45 | TrainL: 335 | TestL: 335 (*1e-3) | LR: 0.000018
+E  50 | TrainL: 336 | TestL: 336 (*1e-3) | LR: 0.000500
+E  55 | TrainL: 335 | TestL: 335 (*1e-3) | LR: 0.000496
+E  60 | TrainL: 334 | TestL: 334 (*1e-3) | LR: 0.000486
+  >> Best model saved: C:/holo/4/inverse_v2_best_e60_l334.mdl
+E  65 | TrainL: 334 | TestL: 333 (*1e-3) | LR: 0.000470
+  >> Best model saved: C:/holo/4/inverse_v2_best_e65_l333.mdl
+E  70 | TrainL: 333 | TestL: 333 (*1e-3) | LR: 0.000449
+E  75 | TrainL: 333 | TestL: 332 (*1e-3) | LR: 0.000423
+  >> Best model saved: C:/holo/4/inverse_v2_best_e75_l332.mdl
+E  80 | TrainL: 332 | TestL: 332 (*1e-3) | LR: 0.000393
+E  85 | TrainL: 332 | TestL: 332 (*1e-3) | LR: 0.000359
+E  90 | TrainL: 332 | TestL: 331 (*1e-3) | LR: 0.000323
+  >> Best model saved: C:/holo/4/inverse_v2_best_e90_l331.mdl
+E  95 | TrainL: 331 | TestL: 331 (*1e-3) | LR: 0.000286
+E 100 | TrainL: 331 | TestL: 331 (*1e-3) | LR: 0.000247
+E 105 | TrainL: 331 | TestL: 331 (*1e-3) | LR: 0.000209
+E 110 | TrainL: 331 | TestL: 330 (*1e-3) | LR: 0.000172
+  >> Best model saved: C:/holo/4/inverse_v2_best_e110_l330.mdl
+E 115 | TrainL: 331 | TestL: 330 (*1e-3) | LR: 0.000137
+E 120 | TrainL: 330 | TestL: 330 (*1e-3) | LR: 0.000105
+E 125 | TrainL: 330 | TestL: 330 (*1e-3) | LR: 0.000076
+E 130 | TrainL: 330 | TestL: 330 (*1e-3) | LR: 0.000052
+E 135 | TrainL: 330 | TestL: 330 (*1e-3) | LR: 0.000033
+E 140 | TrainL: 330 | TestL: 330 (*1e-3) | LR: 0.000020
+E 145 | TrainL: 330 | TestL: 330 (*1e-3) | LR: 0.000012
+E 150 | TrainL: 331 | TestL: 331 (*1e-3) | LR: 0.000500
+E 155 | TrainL: 331 | TestL: 330 (*1e-3) | LR: 0.000499
+E 160 | TrainL: 331 | TestL: 330 (*1e-3) | LR: 0.000496
+E 165 | TrainL: 330 | TestL: 330 (*1e-3) | LR: 0.000492
+E 170 | TrainL: 330 | TestL: 330 (*1e-3) | LR: 0.000487
+E 175 | TrainL: 330 | TestL: 329 (*1e-3) | LR: 0.000480
+  >> Best model saved: C:/holo/4/inverse_v2_best_e175_l329.mdl
+E 180 | TrainL: 330 | TestL: 329 (*1e-3) | LR: 0.000472
+E 185 | TrainL: 330 | TestL: 329 (*1e-3) | LR: 0.000462
+E 190 | TrainL: 330 | TestL: 329 (*1e-3) | LR: 0.000451
+E 195 | TrainL: 329 | TestL: 329 (*1e-3) | LR: 0.000439
+E 200 | TrainL: 329 | TestL: 328 (*1e-3) | LR: 0.000425
+  >> Best model saved: C:/holo/4/inverse_v2_best_e200_l328.mdl
+E 205 | TrainL: 329 | TestL: 329 (*1e-3) | LR: 0.000411
+E 210 | TrainL: 328 | TestL: 328 (*1e-3) | LR: 0.000396
+E 215 | TrainL: 328 | TestL: 328 (*1e-3) | LR: 0.000380
+E 220 | TrainL: 328 | TestL: 328 (*1e-3) | LR: 0.000363
+E 225 | TrainL: 328 | TestL: 328 (*1e-3) | LR: 0.000345
+E 230 | TrainL: 328 | TestL: 328 (*1e-3) | LR: 0.000327
+E 235 | TrainL: 328 | TestL: 328 (*1e-3) | LR: 0.000308
+E 240 | TrainL: 328 | TestL: 328 (*1e-3) | LR: 0.000290
+E 245 | TrainL: 328 | TestL: 328 (*1e-3) | LR: 0.000270
+E 250 | TrainL: 328 | TestL: 327 (*1e-3) | LR: 0.000251
+  >> Best model saved: C:/holo/4/inverse_v2_best_e250_l327.mdl
+E 255 | TrainL: 328 | TestL: 327 (*1e-3) | LR: 0.000232
+E 260 | TrainL: 328 | TestL: 327 (*1e-3) | LR: 0.000213
+E 265 | TrainL: 327 | TestL: 327 (*1e-3) | LR: 0.000194
+E 270 | TrainL: 327 | TestL: 327 (*1e-3) | LR: 0.000176
+E 275 | TrainL: 327 | TestL: 327 (*1e-3) | LR: 0.000158
+E 280 | TrainL: 327 | TestL: 327 (*1e-3) | LR: 0.000140
+E 285 | TrainL: 327 | TestL: 327 (*1e-3) | LR: 0.000124
+E 290 | TrainL: 327 | TestL: 327 (*1e-3) | LR: 0.000108
+E 295 | TrainL: 327 | TestL: 327 (*1e-3) | LR: 0.000093
+E 300 | TrainL: 327 | TestL: 326 (*1e-3) | LR: 0.000079
+  >> Best model saved: C:/holo/4/inverse_v2_best_e300_l326.mdl
+E 305 | TrainL: 327 | TestL: 326 (*1e-3) | LR: 0.000066
+E 310 | TrainL: 327 | TestL: 327 (*1e-3) | LR: 0.000055
+E 315 | TrainL: 327 | TestL: 326 (*1e-3) | LR: 0.000044
+E 320 | TrainL: 327 | TestL: 327 (*1e-3) | LR: 0.000035
+E 325 | TrainL: 327 | TestL: 326 (*1e-3) | LR: 0.000027
+E 330 | TrainL: 327 | TestL: 326 (*1e-3) | LR: 0.000021
+E 335 | TrainL: 327 | TestL: 326 (*1e-3) | LR: 0.000016
+E 340 | TrainL: 327 | TestL: 326 (*1e-3) | LR: 0.000012
+E 345 | TrainL: 327 | TestL: 326 (*1e-3) | LR: 0.000010
+E 350 | TrainL: 327 | TestL: 327 (*1e-3) | LR: 0.000500
+E 355 | TrainL: 328 | TestL: 327 (*1e-3) | LR: 0.000500
+E 360 | TrainL: 328 | TestL: 327 (*1e-3) | LR: 0.000499
+E 365 | TrainL: 327 | TestL: 327 (*1e-3) | LR: 0.000498
+E 370 | TrainL: 327 | TestL: 327 (*1e-3) | LR: 0.000497
+E 375 | TrainL: 328 | TestL: 327 (*1e-3) | LR: 0.000495
+E 380 | TrainL: 327 | TestL: 327 (*1e-3) | LR: 0.000493
+Early stopping at epoch 380 (no improvement for 80 epochs)
+============================================================
+Done! Best test loss: 326 (*1e-3)
+Best model: C:/holo/4/inverse_v2_best_e300_l326.mdl
+Forward model used: C:/holo/4\forward_v2_best_e35_l193.mdl
+Improvement over v1: -9 (*1e-3) = -2.8%

@@ -1,0 +1,13 @@
+rule: {'off': 0, 'g': 1, 'layout': 'T=[[0,1],[2,3]]', 'conj': False, 'pol': 'AtA', 'order': 'sc', 'neg': False}
+rows: [0, 8632, 16536, 18999, 23589, 24211, 33832, 35660]
+row0  fdtd-vs-label 0.3788 | f0-vs-fdtd 0.3110 | ens-vs-fdtd 0.3568 | f0-vs-label 0.1602
+row8632  fdtd-vs-label 0.4310 | f0-vs-fdtd 0.4313 | ens-vs-fdtd 0.3947 | f0-vs-label 0.1926
+row16536  fdtd-vs-label 0.4172 | f0-vs-fdtd 0.3479 | ens-vs-fdtd 0.3479 | f0-vs-label 0.1483
+row18999  fdtd-vs-label 0.3971 | f0-vs-fdtd 0.3117 | ens-vs-fdtd 0.3076 | f0-vs-label 0.2371
+row23589  fdtd-vs-label 0.5064 | f0-vs-fdtd 0.4998 | ens-vs-fdtd 0.4473 | f0-vs-label 0.1629
+row24211  fdtd-vs-label 0.4343 | f0-vs-fdtd 0.3930 | ens-vs-fdtd 0.3942 | f0-vs-label 0.1795
+row33832  fdtd-vs-label 0.3987 | f0-vs-fdtd 0.3747 | ens-vs-fdtd 0.3875 | f0-vs-label 0.1593
+row35660  fdtd-vs-label 0.5073 | f0-vs-fdtd 0.4485 | ens-vs-fdtd 0.4629 | f0-vs-label 0.2051
+MEAN fdtd-vs-label 0.4339 | f0-vs-fdtd 0.3897 | ens-vs-fdtd 0.3874 | f0-vs-label 0.1806
+NULL mismatched pairs: fdtd(i)-vs-label(j) 0.4560 | f0(i)-vs-fdtd(j) 0.4067
+NULL random dataset labels vs fdtd: 0.4352

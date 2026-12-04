@@ -1,0 +1,12 @@
+hypotheses tested: 576; reference: random-pair expectation ~0.3-0.45
+MAE=0.2264 off=1 cols12-15 T=[[0,1],[2,3]] conj=False A.T.A cs neg=False
+MAE=0.2264 off=1 cols12-15 T=[[0,1],[2,3]] conj=True A.T.A cs neg=True
+MAE=0.2481 off=0 cols12-15 T=[[0,1],[2,3]] conj=False A.T.A cs neg=False
+MAE=0.2481 off=0 cols12-15 T=[[0,1],[2,3]] conj=True A.T.A cs neg=True
+MAE=0.3024 off=1 cols12-15 T=[[0,2],[3,1]] conj=False A.T.A cs neg=False
+MAE=0.3024 off=1 cols12-15 T=[[0,2],[3,1]] conj=True A.T.A cs neg=True
+MAE=0.3024 off=1 cols12-15 T=[[0,3],[2,1]] conj=False A.T.A cs neg=False
+MAE=0.3024 off=1 cols12-15 T=[[0,3],[2,1]] conj=True A.T.A cs neg=True
+MAE=0.3157 off=1 cols8-11 T=[[0,1],[2,3]] conj=False A.T.A sc neg=False
+MAE=0.3157 off=1 cols8-11 T=[[0,1],[2,3]] conj=True A.T.A sc neg=True
+worst MAE=0.5114, median=0.4214

@@ -1,7 +1,24 @@
 ============================================================
-Push Holo -> https://github.com/starpacker/holo
+BATCH(throttled) push Holo -> starpacker/holo
+  HEAD 151828fbe9  remote blobs=173
+  candidates=1209 total=206.1 MB
+  need upload=1047  unchanged=162
+  creating blobs (3 workers, throttled)...
+    blob progress 100/1047 (ok=92 fail=8)
+    blob progress 200/1047 (ok=192 fail=8)
+    blob progress 300/1047 (ok=292 fail=8)
+    blob progress 400/1047 (ok=392 fail=8)
+    blob progress 500/1047 (ok=492 fail=8)
+    blob progress 600/1047 (ok=592 fail=8)
+    blob progress 700/1047 (ok=692 fail=8)
+    blob progress 800/1047 (ok=792 fail=8)
+    blob progress 900/1047 (ok=892 fail=8)
+    blob progress 1000/1047 (ok=992 fail=8)
+  blobs created=1039 failed=8
+  building tree (1039 entries) on base 8d8891dd67
+  TREE failed: {'__status__': 502, '__body__': '{\n  "message": "Server Error"\n}\n'}
 ============================================================
-  remote has 138 blobs (head 897f4447ef)
-  tree truncated = False
-  candidate files: 1224
-  progress: 25 uploaded (at 4/inverse_v2_origfwd_best_e130_l315.mdl)
+FINALIZE Holo push
+============================================================
+FINALIZE Holo push
+  HEAD 151828fbe9 base_tree 8d8891dd67 remote_blobs 173

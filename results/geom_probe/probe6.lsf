@@ -1,0 +1,18 @@
+switchtolayout;
+f = "c:/holo/results/geom_probe/probe6_out.txt";
+write(f, "start");
+objs = {"FDTD","source","front_monitor","back_monitor"};
+for(j=1:4){
+  o = objs{j};
+  props = getnamed(o);
+  write(f, "OBJ " + o);
+  for(i=1:length(props)){
+    p = props{i};
+    try {
+      v = getnamed(o, p);
+      if (isstring(v)) { write(f, o + " | " + p + " = " + v); }
+      else { if (length(v)==1) { write(f, o + " | " + p + " = " + num2str(v)); } }
+    } catch(errMsg);
+  }
+}
+write(f, "done");

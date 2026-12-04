@@ -1,0 +1,18 @@
+full shape (103, 16), reduced shape (103, 16), same pixels: True
+compared columns 1-16: max|diff|=0.2347, mean|diff|=0.02824, max|full|=0.2347
+col 1: rms diff=0, rms full=0.155
+col 2: rms diff=0, rms full=0.163
+col 3: rms diff=0, rms full=0.0468
+col 4: rms diff=0, rms full=0.0468
+col 5: rms diff=0, rms full=0.00212
+col 6: rms diff=0, rms full=0.00227
+col 7: rms diff=0, rms full=0.000371
+col 8: rms diff=0, rms full=0.000371
+col 9: rms diff=0.00784, rms full=0.00784
+col 10: rms diff=0.00839, rms full=0.00839
+col 11: rms diff=0.00137, rms full=0.00137
+col 12: rms diff=0.00137, rms full=0.00137
+col 13: rms diff=0.218, rms full=0.218
+col 14: rms diff=0.218, rms full=0.218
+col 15: rms diff=1.12e-05, rms full=1.12e-05
+col 16: rms diff=1.12e-05, rms full=1.12e-05

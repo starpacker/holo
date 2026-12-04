@@ -1,0 +1,26 @@
+load("probe.fsp");
+write("probe3_out.txt", "start");
+?"loaded";
+write("probe3_out.txt", "after load");
+n = getnamed("FDTD","x min");
+write("probe3_out.txt", "x min " + num2str(n));
+write("probe3_out.txt", "x max " + num2str(getnamed("FDTD","x max")));
+write("probe3_out.txt", "y min " + num2str(getnamed("FDTD","y min")));
+write("probe3_out.txt", "y max " + num2str(getnamed("FDTD","y max")));
+write("probe3_out.txt", "z min " + num2str(getnamed("FDTD","z min")));
+write("probe3_out.txt", "z max " + num2str(getnamed("FDTD","z max")));
+write("probe3_out.txt", "bc xmin " + getnamed("FDTD","x min bc"));
+write("probe3_out.txt", "bc ymin " + getnamed("FDTD","y min bc"));
+write("probe3_out.txt", "bc zmin " + getnamed("FDTD","z min bc"));
+write("probe3_out.txt", "bc zmax " + getnamed("FDTD","z max bc"));
+write("probe3_out.txt", "mesh acc " + num2str(getnamed("FDTD","mesh accuracy")));
+write("probe3_out.txt", "sim time " + num2str(getnamed("FDTD","simulation time")));
+names = {"source", "front_monitor", "back_monitor"};
+for (i = 1:3) {
+  nm = names{i};
+  write("probe3_out.txt", nm + " x " + num2str(getnamed(nm,"x")) + " xspan " + num2str(getnamed(nm,"x span")) + " y " + num2str(getnamed(nm,"y")) + " yspan " + num2str(getnamed(nm,"y span")) + " z " + num2str(getnamed(nm,"z")));
+}
+write("probe3_out.txt", "front type " + num2str(getnamed("front_monitor","monitor type")));
+write("probe3_out.txt", "back type " + num2str(getnamed("back_monitor","monitor type")));
+write("probe3_out.txt", "src axis " + getnamed("source","injection axis") + " dir " + getnamed("source","direction"));
+write("probe3_out.txt", "end");

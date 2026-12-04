@@ -1,0 +1,7 @@
+Python: 3.8.19 (default, Mar 20 2024, 19:55:45) [MSC v.1916 64 bit (AMD64)]
+PyTorch: 2.4.0
+CUDA available: True
+CUDA devices: 1
+Device name: NVIDIA T400 4GB
+NumPy: 1.24.3
+OpenCV: 4.11.0

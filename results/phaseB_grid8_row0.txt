@@ -1,0 +1,13 @@
+pilot rows: [0]
+FDTD array shape per row: (103, 16)
+hypotheses tested: 288
+pooled MAE=0.2829 off=0 grp=1 T=[[0,1],[2,3]] conj=False AtA sc neg=False | per-row {0: 0.283}
+pooled MAE=0.2829 off=0 grp=1 T=[[0,1],[2,3]] conj=True AtA sc neg=True | per-row {0: 0.283}
+pooled MAE=0.3009 off=1 grp=1 T=[[0,1],[2,3]] conj=False AtA sc neg=False | per-row {0: 0.301}
+pooled MAE=0.3009 off=1 grp=1 T=[[0,1],[2,3]] conj=True AtA sc neg=True | per-row {0: 0.301}
+pooled MAE=0.3071 off=0 grp=1 T=[[0,2],[3,1]] conj=False AtA sc neg=False | per-row {0: 0.307}
+pooled MAE=0.3071 off=0 grp=1 T=[[0,2],[3,1]] conj=True AtA sc neg=True | per-row {0: 0.307}
+pooled MAE=0.3071 off=0 grp=1 T=[[0,3],[2,1]] conj=False AtA sc neg=False | per-row {0: 0.307}
+pooled MAE=0.3071 off=0 grp=1 T=[[0,3],[2,1]] conj=True AtA sc neg=True | per-row {0: 0.307}
+median pooled MAE over hypotheses: 0.3992
+null (random dataset row vs pilot row) MAE: mean 0.3205, 5th pct 0.1935

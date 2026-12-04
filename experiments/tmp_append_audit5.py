@@ -1,0 +1,12 @@
+text = """
+17. Phase C surrogate-side ablation (VERIFIED, `experiments/phaseC_ablation.py` -> `results/phaseC_ablation.txt/.json`, 0.217 GPU-h, no EM). Independent evaluator: `forward_v0` (not an ensemble member). Eval sets: 300 test-split dataset responses (feasible) and 300 random phase fields (design). 3 training seeds per variant (20261401-03), same architecture and protocol. Independent RMSE, mean over seeds (feasible / design):
+    A single forward 0.2640 / 0.4374; E ensemble 0.2124 / 0.4113; V ensemble+VWCC 0.2268 / 0.4144; S ensemble+SHA 0.2076 / 0.4079; VS ensemble+VWCC+SHA 0.2296 / 0.4447 (seed sd 0.023).
+    Findings, stated as measured:
+    - Using the ensemble as the forward model is the only component with a clear gain over a single forward model (feasible 0.264 -> 0.212, design 0.437 -> 0.411).
+    - VWCC alone did not improve on the plain ensemble (feasible 0.2268 vs 0.2124; design 0.4144 vs 0.4113). VWCC+SHA was worse than the ensemble alone on both target kinds. The implementation was checked and is correct (stop-gradient, mean-normalised weights), so this is a result, not a bug. No fix is applied.
+    - SHA gave a small gain on feasible targets (0.2076 vs 0.2124, within about one seed sd of the spread seen elsewhere) and none on design targets that is distinguishable from E. It does produce nearly binary outputs (binariness 0.08 to 0.01 vs 0.5 to 0.7 without SHA), and the soft-input RMSE of S and VS is much worse (0.335 to 0.345), which confirms the soft-to-hard gap is removed only by the SHA training.
+    - Search ablation (single run per setting, from the VS start): feasible 0.2296 -> 0.1856 (random flips scored with the UGR objective), 0.1828 (steepest, RMSE only), 0.1848 (UGR lambda=1). Design 0.4762 -> 0.4402, 0.4378, 0.4471. UGR with the uncertainty penalty is not better than RMSE-only steepest descent or random flips at equal evaluation count. Differences between search variants (<= 0.01) are small relative to the gain from searching at all (about 0.04).
+    Consequence: the manuscript may not claim that VWCC, SHA or UGR individually improve the surrogate-side independent error. The supported claims are (i) an ensemble reduces forward error and (ii) discrete local search after the network output reduces cycle error. Whether any of this holds under independent EM evaluation is decided only by Phase B.
+"""
+open(r"C:\\holo\\reports\\audit.md", "a", encoding="utf-8").write(text)
+print("ok")

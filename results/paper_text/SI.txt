@@ -1,0 +1,91 @@
+Supporting Information
+Title Transferable Deep Learning Combined With Systematic Optimization Enables Large-Capacity Multiplexing Holography
+S1. Optical resonance of a QR-code nanostructures
+By investigating the near-field electric field distribution of the QR-code-shaped nanostructures, we can discover that such shaped nanostructures offer more diverse optical resonances, providing increased possibilities for functional integration in holographic imaging. By the Finite-Difference Time-Domain (FDTD) simulations, the sample nanostructure in Figure 2a is set up, with a monitor placed 10 nm above the nanostructure. The electric field intensity distribution captured by the monitor is obtained with linearly polarized light incident at different polarization angles(Figure S1). Metal pixels exhibit near-field enhancement along the edges or corners aligned with the polarization direction, and the distribution of pixels with different geometric shapes also constitutes different hotspot distributions within the unit cell. One possible analysis method is to simulate the charge oscillation of each pixel by one or several electric dipoles. However, deep learning can bypass the analysis and calculation of a large number of electric dipoles, directly giving the relationship between geometric structure and optical response after training on a dataset, providing new insights for the inverse design of nanostructures.
+Figure S1. Near-field electric distribution under different polarized incidence.
+Under the incident light of x-polarized plane waves, the electric field intensity distributions captured by the monitor at different working wavelengths are collected(Figure S2). When there is only one pixel vacant between two pixels along the x-direction, a near-field enhancement effect can be observed at larger operating wavelengths. For incident y-polarized plane waves, the electric field intensity distributions at different working wavelengths are also collected. At a wavelength of 1060 nm, significant near-field enhancement arises from the two opposing V-shaped structures below and above, which corresponds to the prominent absorption dip around 1100 nm in Figure 2b. Observations and analyses of the above near-field electric field distributions indicate that the optical resonances of the QR-code-shaped nanostructures vary with the incident polarization state and working wavelength. Optical resonances excite electric field distributions in the near-field region, which propagate to the far-field region to form reflection phases and intensities. While analyzing the resonance of a single pixel is straightforward, and the resonance enhancement characteristics of the unit cells composed of several pixels can also be captured, analyzing the resonance of the entire QR-code-shaped unit cell is complex. Deep learning offers a potential way to bypass resonance analysis, fully exploring the optical responses corresponding to the 236=6.87×1010 different shapes possible.
+Figure S2. Near-field electric distribution at different working wavelength.
+For the unit cell depicted in Figure 2a, its reflection response is simulated both in air and in oil with a refractive index of 1.51. Since the wavelength of the same light beam differs when passing through media with different refractive indices, the working wavelengths discussed below refer to those in vacuum. The y-polarized monochromatic plane waves illuminate the unit cell. At the working wavelength of 1060 nm, strong optical resonance occurs in the nanostructure in air, but not in oil. At 1310 nm, strong optical resonance is observed in the nanostructure in oil, but not in air. At 1550 nm, the positions of near-field enhancement differ, with the nanostructure in oil exhibiting stronger light than that in air. It is evident that the QR-code-shaped nanostructures have a certain sensitivity to the refractive index of the environment, capable of altering their optical resonance in response to environmental changes. Differences in optical resonance cause variations in the electric field distribution in the near-field, which propagate to the far-field to result in differences in optical phases, making the realization of mimetic metasurfaces possible.
+Figure S3. Near-field electric distribution in different environmental index.
+S2. Architecture of neural networks
+Inverse neural network 
+Layer type
+Input
+Output
+Convolution core
+Activation function
+Dense layer
+24
+64
+ReLU
+Dense layer
+64
+128
+ReLU
+Dense layer
+128
+256
+ReLU
+Dense layer
+256
+576
+ReLU
+Flatten layer
+576
+6×6×16
+Convolution layer
+6×6×16
+6×6×8
+3×3×8
+ReLU
+Convolution layer
+6×6×8
+6×6
+3×3
+Sigmoid
+Forward neural network 
+Layer type
+Input
+Output
+Convolution core
+Activation function
+Convolution layer
+6×6
+6×6×8
+3×3×8
+ReLU
+Convolution layer
+6×6×8
+6×6×16
+3×3×16
+ReLU
+Max pooling layer
+6×6×16
+3×3×16
+2×2
+Reshape layer
+6×6×16
+576
+Dense layer
+144
+256
+ReLU
+Dense layer
+256
+128
+ReLU
+Dense layer
+128
+64
+ReLU
+Dense layer
+64
+24
+Sigmoid
+S3. Train loss of neural networks
+Figure S4. Loss during training process. (a) 12-channel networks of figure 3c. (b) 30-channel networks of figure 3d. The red lines refer to train loss and the black lines refer to test loss.
+S4. Hologram before optimization
+Figure S5. Holograms of figure 3c without optimization.
+S5. Optimization process and results
+Figure S6 Loss between the target patterns and the holograms during optimization. The dark blue dots refer to holograms of figure 3c (12-channel), the light blue dots refer to figure 3d (30-channel), the dark green dots refer to figure 4d (12-channel mimicry), and the light green dots refer to figure 4e (40-channel mimicry). 
+Figure S7. The correlation coefficient matrices. (a) 30 channel holograms of figure 3d. (b) 40 channel holograms of figure 4e.

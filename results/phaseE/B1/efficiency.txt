@@ -1,0 +1,4 @@
+670_xx_(+1,0): R_total 0.172 desired 0.0276 strongest (1, 0) 0.0276 zero-order 0.0082 gate True
+800_xx_(0,+1): R_total 0.172 desired 0.0322 strongest (0, 1) 0.0322 zero-order 0.0136 gate True
+670_yy_(-1,0): R_total 0.135 desired 0.0414 strongest (-1, 0) 0.0414 zero-order 0.0189 gate True
+800_yy_(0,-1): R_total 0.135 desired 0.0261 strongest (0, -1) 0.0261 zero-order 0.0006 gate True

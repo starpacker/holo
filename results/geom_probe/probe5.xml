@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites testcount="1" failures="0" errors="1">
+    <testsuite name="probe5" tests="1">
+        <testcase name="c:\holo\results\geom_probe\probe5.lsf" failures="0" errors="1">
+            <error result="error" message="isstring is not a valid function or variable name" buffer="c:\holo\results\geom_probe\probe5.lsf" file="c:\holo\results\geom_probe\probe5.lsf" line="7"/>
+        </testcase>
+    </testsuite>
+</testsuites>

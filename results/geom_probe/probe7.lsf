@@ -1,0 +1,16 @@
+switchtolayout;
+f = "c:/holo/results/geom_probe/probe7_out.txt";
+write(f, "start");
+list = {"FDTD|x","FDTD|x span","FDTD|y","FDTD|y span","FDTD|z min","FDTD|z max","FDTD|x min bc","FDTD|x max bc","FDTD|y min bc","FDTD|y max bc","FDTD|z min bc","FDTD|z max bc","FDTD|mesh accuracy","FDTD|simulation time","source|x","source|x span","source|y","source|y span","source|z","source|injection axis","source|direction","source|polarization angle","source|wavelength start","source|wavelength stop","front_monitor|x","front_monitor|x span","front_monitor|y","front_monitor|y span","front_monitor|z","back_monitor|x","back_monitor|x span","back_monitor|y","back_monitor|y span","back_monitor|z","front_monitor|monitor type","front_monitor|override global monitor settings","front_monitor|frequency points"};
+for(i=1:length(list)){
+  s = list{i};
+  k = findstring(s, "|");
+  o = substring(s, 1, k-1);
+  p = substring(s, k+1, length(s)-k);
+  try {
+    v = getnamed(o, p);
+    write(f, s + " = " + num2str(v));
+  } catch(errMsg);
+  if (errMsg != "") { write(f, s + " ERR " + errMsg); errMsg = ""; }
+}
+write(f, "done");

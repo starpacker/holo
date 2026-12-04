@@ -1,0 +1,36 @@
+trained A seed 20261401 (25s)
+trained A seed 20261402 (50s)
+trained A seed 20261403 (76s)
+trained E seed 20261401 (134s)
+trained E seed 20261402 (192s)
+trained E seed 20261403 (250s)
+trained V seed 20261401 (309s)
+trained V seed 20261402 (368s)
+trained V seed 20261403 (427s)
+trained S seed 20261401 (486s)
+trained S seed 20261402 (544s)
+trained S seed 20261403 (603s)
+trained VS seed 20261401 (662s)
+trained VS seed 20261402 (721s)
+trained VS seed 20261403 (779s)
+
+feasible A  indep RMSE 0.2640 (sd over seeds 0.0054) per-wl [0.2141, 0.243, 0.3005] | self-ens 0.2469 | soft-input indep 0.2395 | binariness 0.544
+feasible E  indep RMSE 0.2124 (sd over seeds 0.0003) per-wl [0.1803, 0.2054, 0.2265] | self-ens 0.1946 | soft-input indep 0.1925 | binariness 0.684
+feasible V  indep RMSE 0.2268 (sd over seeds 0.0031) per-wl [0.201, 0.2074, 0.2424] | self-ens 0.2083 | soft-input indep 0.2067 | binariness 0.659
+feasible S  indep RMSE 0.2076 (sd over seeds 0.0041) per-wl [0.172, 0.2033, 0.2229] | self-ens 0.1907 | soft-input indep 0.3352 | binariness 0.081
+feasible VS indep RMSE 0.2296 (sd over seeds 0.0005) per-wl [0.194, 0.2139, 0.2539] | self-ens 0.2133 | soft-input indep 0.3450 | binariness 0.069
+design A  indep RMSE 0.4374 (sd over seeds 0.0024) per-wl [0.4571, 0.4294, 0.4185] | self-ens 0.4141 | soft-input indep 0.3795 | binariness 0.488
+design E  indep RMSE 0.4113 (sd over seeds 0.0010) per-wl [0.445, 0.3938, 0.3871] | self-ens 0.3898 | soft-input indep 0.3734 | binariness 0.533
+design V  indep RMSE 0.4144 (sd over seeds 0.0037) per-wl [0.4576, 0.3873, 0.3884] | self-ens 0.3972 | soft-input indep 0.3790 | binariness 0.555
+design S  indep RMSE 0.4079 (sd over seeds 0.0021) per-wl [0.4209, 0.4033, 0.3927] | self-ens 0.3886 | soft-input indep 0.4190 | binariness 0.026
+design VS indep RMSE 0.4447 (sd over seeds 0.0233) per-wl [0.4674, 0.4339, 0.4254] | self-ens 0.4318 | soft-input indep 0.4210 | binariness 0.010
+
+search feasible start(VS)            indep RMSE 0.2296 self-ens 0.2143
+search feasible random_flips_Jugr    indep RMSE 0.1856 self-ens 0.1589
+search feasible steepest_rmse_only   indep RMSE 0.1828 self-ens 0.1525
+search feasible UGR_lambda1          indep RMSE 0.1848 self-ens 0.1579
+search design start(VS)            indep RMSE 0.4762 self-ens 0.4708
+search design random_flips_Jugr    indep RMSE 0.4402 self-ens 0.4301
+search design steepest_rmse_only   indep RMSE 0.4378 self-ens 0.4237
+search design UGR_lambda1          indep RMSE 0.4471 self-ens 0.4403
+gpu_hours 0.217

@@ -1,0 +1,15 @@
+start
+n=9
+Au_substrate | type=Rectangle | x span=5e-07 | y span=5e-07 | z=-1.5e-07 | z span=1e-07 | material=Au (Gold) - Palik
+SiO2 | type=Rectangle | x span=5e-07 | y span=5e-07 | z=-5e-08 | z span=1e-07 | material=SiO2 (Glass) - Palik Copy 1
+Si | type=Rectangle | x span=5e-07 | y span=5e-07 | z=-3.75e-07 | z span=3.5e-07 | material=Si (Silicon) - Palik Copy 1
+FDTD | type=FDTD | x span=4.8e-07 | y span=4.8e-07 | z=1e-07 | z span=1.2e-06
+source | type=PlaneSource | x span=9.6e-07 | y span=9.6e-07 | z=-5e-07 | z span=0
+front_monitor | type=DFTMonitor | x span=4.8e-07 | y span=4.8e-07 | z=3e-07 | z span=0
+back_monitor | type=DFTMonitor | x span=4.8e-07 | y span=4.8e-07 | z=-5e-07 | z span=0
+mesh | type=Mesh | x span=4.8e-07 | y span=4.8e-07 | z=1.5e-08 | z span=4.2e-08
+structures | type=Structure Group | z=0
+rect0 material=Au (Gold) - Palik
+FDTD bc x=Periodic y=Periodic zmin=PML zmax=PML
+src axis=z-axis dir=Forward
+end

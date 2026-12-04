@@ -1,0 +1,49 @@
+============================================================
+Forward Model v2 (StO_v2) Training - Improved
+============================================================
+Device: cuda:0
+Loading dataset...
+Loaded 44033 samples in 1.4s, opr dim=60
+Parameters: 903964
+Train: 39629, Test: 4404, Batches: 310, Epochs: 500
+LR: 0.002, Batch: 128, Patience: 80
+Optimizer: AdamW (weight_decay=1e-4)
+Scheduler: CosineAnnealingWarmRestarts (T0=50, Tmult=2)
+============================================================
+E   0 | TrainL: 244 | TestL: 251 (*1e-3) | LR: 0.001998
+  >> Best model saved: C:/holo/4/forward_v2_best_e0_l251.mdl
+E   5 | TrainL: 199 | TestL: 214 (*1e-3) | LR: 0.001930
+  >> Best model saved: C:/holo/4/forward_v2_best_e5_l214.mdl
+E  10 | TrainL: 187 | TestL: 206 (*1e-3) | LR: 0.001772
+  >> Best model saved: C:/holo/4/forward_v2_best_e10_l206.mdl
+E  15 | TrainL: 178 | TestL: 201 (*1e-3) | LR: 0.001538
+  >> Best model saved: C:/holo/4/forward_v2_best_e15_l201.mdl
+E  20 | TrainL: 170 | TestL: 196 (*1e-3) | LR: 0.001252
+  >> Best model saved: C:/holo/4/forward_v2_best_e20_l196.mdl
+E  25 | TrainL: 162 | TestL: 195 (*1e-3) | LR: 0.000943
+  >> Best model saved: C:/holo/4/forward_v2_best_e25_l195.mdl
+E  30 | TrainL: 156 | TestL: 194 (*1e-3) | LR: 0.000639
+  >> Best model saved: C:/holo/4/forward_v2_best_e30_l194.mdl
+E  35 | TrainL: 151 | TestL: 193 (*1e-3) | LR: 0.000371
+  >> Best model saved: C:/holo/4/forward_v2_best_e35_l193.mdl
+E  40 | TrainL: 147 | TestL: 193 (*1e-3) | LR: 0.000165
+E  45 | TrainL: 145 | TestL: 193 (*1e-3) | LR: 0.000041
+E  50 | TrainL: 160 | TestL: 198 (*1e-3) | LR: 0.002000
+E  55 | TrainL: 156 | TestL: 195 (*1e-3) | LR: 0.001982
+E  60 | TrainL: 151 | TestL: 195 (*1e-3) | LR: 0.001941
+E  65 | TrainL: 147 | TestL: 196 (*1e-3) | LR: 0.001877
+E  70 | TrainL: 144 | TestL: 195 (*1e-3) | LR: 0.001791
+E  75 | TrainL: 140 | TestL: 195 (*1e-3) | LR: 0.001686
+E  80 | TrainL: 139 | TestL: 195 (*1e-3) | LR: 0.001564
+E  85 | TrainL: 136 | TestL: 196 (*1e-3) | LR: 0.001429
+E  90 | TrainL: 131 | TestL: 195 (*1e-3) | LR: 0.001283
+E  95 | TrainL: 130 | TestL: 196 (*1e-3) | LR: 0.001130
+E 100 | TrainL: 128 | TestL: 195 (*1e-3) | LR: 0.000974
+E 105 | TrainL: 126 | TestL: 195 (*1e-3) | LR: 0.000819
+E 110 | TrainL: 123 | TestL: 195 (*1e-3) | LR: 0.000668
+E 115 | TrainL: 120 | TestL: 195 (*1e-3) | LR: 0.000526
+Early stopping at epoch 115 (no improvement for 80 epochs)
+============================================================
+Done! Best test loss: 193 (*1e-3)
+Best model: C:/holo/4/forward_v2_best_e35_l193.mdl
+Improvement over v1: 12 (*1e-3) = 5.9%

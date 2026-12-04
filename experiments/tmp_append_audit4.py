@@ -1,0 +1,6 @@
+text = """
+14. Target freezing (VERIFIED, `experiments/freeze_protocol.py` -> `experiments/targets_frozen.npz/json`, written before any B0-B3 FDTD result). 12 feasible targets = stored responses of dataset rows [362, 459, 564, 1002, 7185, 15351, 19508, 21578, 22479, 34675, 40771, 41405] (seed 20261203). 12 design targets = random phase fields of 30 phases (seed 20261204). Targets are not changed after this point. Feasible rows are excluded from any lookup library.
+15. Ensemble (VERIFIED, `experiments/phaseC_ensemble.py` -> `results/forward_ens/metrics.json`, 0.073 GPU-h). Five members on the same rotation-grouped split as item 9, seeds 20261301-20261305, 60 epochs. Member test RMSE 0.2043, 0.2032, 0.2045, 0.2035, 0.2048 (mean 0.2041). Ensemble-mean test RMSE 0.1882 (530 nm 0.1385, 670 nm 0.1957, 800 nm 0.2207). Mean member spread (std) 0.0635. The manuscript's single-model 0.1758 and ensemble figures are not reproduced on a leak-free split. The ensemble gain is real but small (0.2041 -> 0.1882).
+16. Manuscript item "1060/1064 nm" (VERIFIED in reports/manuscript_audit.md): the mismatch was NOT confirmed. The oil refractive index mismatch (1.44 vs 1.51 in the SI) is confirmed.
+"""
+open(r"C:\holo\reports\audit.md", "a", encoding="utf-8").write(text)

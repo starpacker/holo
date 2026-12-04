@@ -1,0 +1,14 @@
+n_rows 44033 unique strings 42987
+bad_len 0
+fill fraction mean 0.47292497798368394 min 2 max 32
+exact duplicate groups (count>1): 598 rows involved: 1644
+unique classes under 180deg rotation: 42603
+classes with >1 member: 588 rows involved: 2018
+self-symmetric (rot180 == itself) rows: 40
+rows whose distinct 180deg partner is also in dataset: 1563
+opr 530 (44033, 20) NaN 0 inf 0
+opr 670 (44033, 20) NaN 0 inf 0
+opr 800 (44033, 20) NaN 0 inf 0
+exact-duplicate pairs 715 MAE mean 0.0181 median 0.0000 max 0.1054
+rot180-partner pairs 715 MAE mean 0.0273 median 0.0268 max 0.1056
+random-pair MAE (seed 0): 0.3374

@@ -1,0 +1,29 @@
+============================================================
+Forward Model (StO) Training - MAPPO env
+============================================================
+Device: cuda:0
+Loading dataset...
+Loaded 44033 samples in 1.3s, opr dim=60
+Parameters: 83468
+Train: 39629, Test: 4404, Batches: 620, Epochs: 200
+============================================================
+E   0 | TrainL: 265 | TestL: 252 (*1e-3)
+  >> Best model saved: C:/holo/4/forward_best_e0_l252.mdl
+E  10 | TrainL: 208 | TestL: 211 (*1e-3)
+  >> Best model saved: C:/holo/4/forward_best_e10_l211.mdl
+E  20 | TrainL: 198 | TestL: 208 (*1e-3)
+  >> Best model saved: C:/holo/4/forward_best_e20_l208.mdl
+E  30 | TrainL: 193 | TestL: 206 (*1e-3)
+  >> Best model saved: C:/holo/4/forward_best_e30_l206.mdl
+E  40 | TrainL: 189 | TestL: 205 (*1e-3)
+  >> Best model saved: C:/holo/4/forward_best_e40_l205.mdl
+E  50 | TrainL: 187 | TestL: 205 (*1e-3)
+E  60 | TrainL: 186 | TestL: 205 (*1e-3)
+E  70 | TrainL: 184 | TestL: 206 (*1e-3)
+E  80 | TrainL: 183 | TestL: 206 (*1e-3)
+E  90 | TrainL: 182 | TestL: 206 (*1e-3)
+E 100 | TrainL: 181 | TestL: 207 (*1e-3)
+E 110 | TrainL: 181 | TestL: 207 (*1e-3)
+E 120 | TrainL: 180 | TestL: 207 (*1e-3)
+E 130 | TrainL: 180 | TestL: 207 (*1e-3)
+E 140 | TrainL: 179 | TestL: 207 (*1e-3)

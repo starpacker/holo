@@ -1,0 +1,11 @@
+opr_530: shape=(44033, 20) min=0.000000 max=1.000000
+opr_670: shape=(44033, 20) min=0.000000 max=1.000000
+opr_800: shape=(44033, 20) min=0.000000 max=1.000000
+opr_530: pair radius^2 mean=1.000000 std=0.000001 min=0.999997 max=1.000003
+opr_670: pair radius^2 mean=1.000000 std=0.000001 min=0.999997 max=1.000003
+opr_800: pair radius^2 mean=1.000000 std=0.000001 min=0.999997 max=1.000003
+single_data pixel_index=[1, 3, 4, 5, 9, 15, 16, 18, 19, 21, 24, 27]
+expected 36-bit string (1-based flat index) = 101110001000001101101001001000000000
+matching dataset rows: []
+FDTD data shape=(103, 16)
+No dataset row matches single_data.txt pixel list; cannot compare directly.

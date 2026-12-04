@@ -1,0 +1,4 @@
+B0 {'masked_ens_rmse': 0.29166555404663086, 'masked_f0_rmse': 0.28200167417526245, 'unique_cells': 16, 'mean_fill': 0.5347222222222222}
+B1 {'masked_ens_rmse': 0.21709954738616943, 'masked_f0_rmse': 0.14047829806804657, 'unique_cells': 16, 'mean_fill': 0.5260416666666666}
+B2 {'masked_ens_rmse': 0.23503978550434113, 'masked_f0_rmse': 0.25916290283203125, 'unique_cells': 16, 'mean_fill': 0.546875}
+B3 {'masked_ens_rmse': 0.157700315117836, 'masked_f0_rmse': 0.1752006709575653, 'unique_cells': 16, 'mean_fill': 0.5104166666666666}

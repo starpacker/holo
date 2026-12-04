@@ -1,0 +1,6 @@
+trained B0,B2 in 84s
+B0 ens-cycle RMSE feasible 0.2791 design 0.4151 | f0-cycle 0.3442
+B1 ens-cycle RMSE feasible 0.2143 design 0.3742 | f0-cycle 0.2719
+B2 ens-cycle RMSE feasible 0.2348 design 0.4160 | f0-cycle 0.3422
+B3 ens-cycle RMSE feasible 0.1779 design 0.3722 | f0-cycle 0.2834
+unique designs: 96

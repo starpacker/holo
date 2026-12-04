@@ -1,0 +1,5 @@
+Self-consistent inverse design
+of multifunctional metasurfaces
+Learned forward model + discrete search
+checked with independent FDTD
+(computational study, draft)

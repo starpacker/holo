@@ -1,0 +1,43 @@
+============================================================
+Inverse Model (OtS) Training - MAPPO env
+============================================================
+Device: cuda:0
+Loading forward model: C:/holo/4/44033fe50l201.mdl
+Forward model params: 83468
+Inverse model params: 194531
+Samples/epoch: 10000, Batches: 157, Epochs: 200
+Channels: 30, Optical dim: 60=60
+============================================================
+E   0 | TrainL: 361 | TestL: 351 (*1e-3)
+  >> Best model saved: C:/holo/4/inverse_best_e0_l351.mdl
+E  10 | TrainL: 330 | TestL: 330 (*1e-3)
+  >> Best model saved: C:/holo/4/inverse_best_e10_l330.mdl
+E  20 | TrainL: 326 | TestL: 326 (*1e-3)
+  >> Best model saved: C:/holo/4/inverse_best_e20_l326.mdl
+E  30 | TrainL: 324 | TestL: 324 (*1e-3)
+  >> Best model saved: C:/holo/4/inverse_best_e30_l324.mdl
+E  40 | TrainL: 323 | TestL: 323 (*1e-3)
+  >> Best model saved: C:/holo/4/inverse_best_e40_l323.mdl
+E  50 | TrainL: 322 | TestL: 324 (*1e-3)
+E  60 | TrainL: 322 | TestL: 322 (*1e-3)
+  >> Best model saved: C:/holo/4/inverse_best_e60_l322.mdl
+E  70 | TrainL: 322 | TestL: 322 (*1e-3)
+E  80 | TrainL: 321 | TestL: 321 (*1e-3)
+  >> Best model saved: C:/holo/4/inverse_best_e80_l321.mdl
+E  90 | TrainL: 321 | TestL: 321 (*1e-3)
+E 100 | TrainL: 321 | TestL: 320 (*1e-3)
+  >> Best model saved: C:/holo/4/inverse_best_e100_l320.mdl
+E 110 | TrainL: 320 | TestL: 319 (*1e-3)
+  >> Best model saved: C:/holo/4/inverse_best_e110_l319.mdl
+E 120 | TrainL: 320 | TestL: 322 (*1e-3)
+E 130 | TrainL: 320 | TestL: 320 (*1e-3)
+E 140 | TrainL: 320 | TestL: 320 (*1e-3)
+E 150 | TrainL: 320 | TestL: 320 (*1e-3)
+E 160 | TrainL: 319 | TestL: 317 (*1e-3)
+  >> Best model saved: C:/holo/4/inverse_best_e160_l317.mdl
+E 170 | TrainL: 319 | TestL: 320 (*1e-3)
+E 180 | TrainL: 320 | TestL: 320 (*1e-3)
+E 190 | TrainL: 319 | TestL: 318 (*1e-3)
+============================================================
+Done! Best test loss: 317 (*1e-3)
+Best model: C:/holo/4/inverse_best_e160_l317.mdl

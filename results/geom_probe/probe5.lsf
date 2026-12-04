@@ -1,0 +1,24 @@
+switchtolayout;
+f = "c:/holo/results/geom_probe/probe5_out.txt";
+write(f, "start");
+names = {"x","x span","y","y span","z min","z max","x min bc","x max bc","y min bc","y max bc","z min bc","z max bc","mesh accuracy","simulation time"};
+for(i=1:length(names)){
+  v = getnamed("FDTD", names{i});
+  if (isstring(v)) { write(f, "FDTD " + names{i} + " = " + v); }
+  else { write(f, "FDTD " + names{i} + " = " + num2str(v)); }
+}
+sn = {"x","x span","y","y span","z","injection axis","direction","polarization angle"};
+for(i=1:length(sn)){
+  v = getnamed("source", sn{i});
+  if (isstring(v)) { write(f, "source " + sn{i} + " = " + v); }
+  else { write(f, "source " + sn{i} + " = " + num2str(v)); }
+}
+mn = {"x","x span","y","y span","z"};
+mons = {"front_monitor","back_monitor"};
+for(j=1:2){
+  for(i=1:length(mn)){
+    v = getnamed(mons{j}, mn{i});
+    write(f, mons{j} + " " + mn{i} + " = " + num2str(v));
+  }
+}
+write(f, "done");
